@@ -1,0 +1,1511 @@
+Source commit: da37604cce55d6a235c8e83f9ebd3101b2514064
+Source tree: d8483f1a4d509a2781fddee981fb22a8f9822a7f
+Captured: 2026-11-28T18:52:02.7884736+00:00 to 2026-11-28T18:52:04.4930049+00:00
+Command argv (absolute executable path redacted): ["<cargo>", "test", "--locked", "-p", "craft-update", "--features", "screen-testing", "--lib", "--jobs", "2", "msi_copy::tests::a_registration_in_the_other_context_is_another_copys_and_stops_the_update", "--", "--test-threads=1", "--exact"]
+Actual result fields (personal/process identifiers omitted):
+{
+  "status": "FOCUSED_TEST_PASSED",
+  "cargo_exit_code": 0,
+  "wrapper_exit_code": 0,
+  "owned_job_closed": true,
+  "owned_job_active_processes": 0,
+  "matching_reader_count": 0,
+  "source_checks": {
+    "head_unchanged": true,
+    "diff_unchanged": true,
+    "cargo_lock_unchanged": true
+  }
+}
+Original stdout SHA-256: ebf6f1f6762a9485b0657b0eacf2eb597765ef6a1bae7c5d736e6a168a24f244
+Original stderr SHA-256: 6da4235d025ff765cc8115efb169ae91d16b0fbe2ecc4af2865ebc63f9f71d1c
+Original stdout bytes: 217; original stderr bytes: 75125
+
+=== COMPLETE STDOUT (deterministically sanitized) ===
+
+running 1 test
+test msi_copy::tests::a_registration_in_the_other_context_is_another_copys_and_stops_the_update ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 178 filtered out; finished in 0.00s
+
+
+=== COMPLETE STDERR (deterministically sanitized) ===
+warning: Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: workspace (manifest) generated 1 warning
+warning: crates\ora\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ora` (manifest) generated 1 warning
+warning: crates\dpx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dpx` (manifest) generated 1 warning
+warning: crates\format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-format` (manifest) generated 1 warning
+warning: crates\penpot\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-penpot` (manifest) generated 1 warning
+warning: crates\dds\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dds` (manifest) generated 1 warning
+warning: crates\ease\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ease` (manifest) generated 1 warning
+warning: crates\jxl\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-jxl` (manifest) generated 1 warning
+warning: crates\wordmodel\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-wordmodel` (manifest) generated 1 warning
+warning: crates\quit\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-quit` (manifest) generated 1 warning
+warning: crates\video\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-video` (manifest) generated 1 warning
+warning: crates\ai-core\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ai-core` (manifest) generated 1 warning
+warning: crates\heif\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-heif` (manifest) generated 1 warning
+warning: crates\pbr\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pbr` (manifest) generated 1 warning
+warning: crates\ps\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ps` (manifest) generated 1 warning
+warning: crates\kiwi\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-kiwi` (manifest) generated 1 warning
+warning: crates\texture\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-texture` (manifest) generated 1 warning
+warning: crates\xml\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xml` (manifest) generated 1 warning
+warning: crates\document-bundle\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-document-bundle` (manifest) generated 1 warning
+warning: crates\sbs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sbs` (manifest) generated 1 warning
+warning: crates\offcrypto\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-offcrypto` (manifest) generated 1 warning
+warning: crates\gpu-wgpu\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu-wgpu` (manifest) generated 1 warning
+warning: crates\mcp-server\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mcp-server` (manifest) generated 1 warning
+warning: crates\hdr\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-hdr` (manifest) generated 1 warning
+warning: crates\sniff\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sniff` (manifest) generated 1 warning
+warning: crates\wasm\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-wasm` (manifest) generated 1 warning
+warning: crates\dav\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dav` (manifest) generated 1 warning
+warning: crates\latex\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-latex` (manifest) generated 1 warning
+warning: crates\design-lint\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-design-lint` (manifest) generated 1 warning
+warning: crates\stencilcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-stencilcraft-format` (manifest) generated 1 warning
+warning: crates\timeline\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-timeline` (manifest) generated 1 warning
+warning: crates\affinity\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-affinity` (manifest) generated 1 warning
+warning: crates\pcap\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pcap` (manifest) generated 1 warning
+warning: crates\silhouette-studio\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-silhouette-studio` (manifest) generated 1 warning
+warning: crates\sqlite\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sqlite` (manifest) generated 1 warning
+warning: crates\xfl\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xfl` (manifest) generated 1 warning
+warning: crates\epub\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-epub` (manifest) generated 1 warning
+warning: crates\ui\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui` (manifest) generated 1 warning
+warning: crates\har\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-har` (manifest) generated 1 warning
+warning: crates\layers\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-layers` (manifest) generated 1 warning
+warning: crates\cloud-ui\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cloud-ui` (manifest) generated 1 warning
+warning: crates\aaf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-aaf` (manifest) generated 1 warning
+warning: crates\ews\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ews` (manifest) generated 1 warning
+warning: crates\figcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-figcraft-format` (manifest) generated 1 warning
+warning: crates\score\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-score` (manifest) generated 1 warning
+warning: crates\plotter\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-plotter` (manifest) generated 1 warning
+warning: crates\ui-test-kit\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-test-kit` (manifest) generated 1 warning
+warning: crates\jmap\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-jmap` (manifest) generated 1 warning
+warning: crates\dialogs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dialogs` (manifest) generated 1 warning
+warning: crates\material-graph\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-material-graph` (manifest) generated 1 warning
+warning: crates\prepress\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-prepress` (manifest) generated 1 warning
+warning: crates\tga\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-tga` (manifest) generated 1 warning
+warning: crates\frame\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-frame` (manifest) generated 1 warning
+warning: crates\shx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-shx` (manifest) generated 1 warning
+warning: crates\window\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-window` (manifest) generated 1 warning
+warning: crates\ui-widgets\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-widgets` (manifest) generated 1 warning
+warning: crates\html\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-html` (manifest) generated 1 warning
+warning: crates\render-parity\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-render-parity` (manifest) generated 1 warning
+warning: crates\palette\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-palette` (manifest) generated 1 warning
+warning: crates\ppt-binary\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ppt-binary` (manifest) generated 1 warning
+warning: crates\sf2\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sf2` (manifest) generated 1 warning
+warning: crates\cdr\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cdr` (manifest) generated 1 warning
+warning: crates\develop-model\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-develop-model` (manifest) generated 1 warning
+warning: crates\ui-patterns\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-patterns` (manifest) generated 1 warning
+warning: crates\mcmat\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mcmat` (manifest) generated 1 warning
+warning: crates\kra\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-kra` (manifest) generated 1 warning
+warning: crates\ical\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ical` (manifest) generated 1 warning
+warning: crates\proto\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-proto` (manifest) generated 1 warning
+warning: crates\browse\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-browse` (manifest) generated 1 warning
+warning: crates\suite-account\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-suite-account` (manifest) generated 1 warning
+warning: crates\jpeg\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-jpeg` (manifest) generated 1 warning
+warning: crates\font-subset\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-font-subset` (manifest) generated 1 warning
+warning: crates\pcraft-bundle\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pcraft-bundle` (manifest) generated 1 warning
+warning: crates\jsonrpc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-jsonrpc` (manifest) generated 1 warning
+warning: crates\dex\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dex` (manifest) generated 1 warning
+warning: crates\ipp\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ipp` (manifest) generated 1 warning
+warning: crates\webp\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-webp` (manifest) generated 1 warning
+warning: crates\fig\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-fig` (manifest) generated 1 warning
+warning: crates\proof\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-proof` (manifest) generated 1 warning
+warning: crates\host\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-host` (manifest) generated 1 warning
+warning: crates\flags\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-flags` (manifest) generated 1 warning
+warning: crates\draw\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-draw` (manifest) generated 1 warning
+warning: crates\theme-store\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-theme-store` (manifest) generated 1 warning
+warning: crates\audio\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-audio` (manifest) generated 1 warning
+warning: crates\atomic\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-atomic` (manifest) generated 1 warning
+warning: crates\captions\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-captions` (manifest) generated 1 warning
+warning: crates\aep\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-aep` (manifest) generated 1 warning
+warning: crates\fonts-build\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-fonts-build` (manifest) generated 1 warning
+warning: crates\xfdf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xfdf` (manifest) generated 1 warning
+warning: crates\eps\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-eps` (manifest) generated 1 warning
+warning: crates\elf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-elf` (manifest) generated 1 warning
+warning: crates\media-testkit\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-media-testkit` (manifest) generated 1 warning
+warning: crates\font-manager\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-font-manager` (manifest) generated 1 warning
+warning: crates\color-ui\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-color-ui` (manifest) generated 1 warning
+warning: crates\mime\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mime` (manifest) generated 1 warning
+warning: crates\gif\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gif` (manifest) generated 1 warning
+warning: crates\pe\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pe` (manifest) generated 1 warning
+warning: crates\image-codecs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-image-codecs` (manifest) generated 1 warning
+warning: crates\crs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-crs` (manifest) generated 1 warning
+warning: crates\tar\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-tar` (manifest) generated 1 warning
+warning: crates\doc-binary\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-doc-binary` (manifest) generated 1 warning
+warning: crates\drawingml\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-drawingml` (manifest) generated 1 warning
+warning: crates\stencilcraft-document\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-stencilcraft-document` (manifest) generated 1 warning
+warning: crates\keymap\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-keymap` (manifest) generated 1 warning
+warning: crates\review\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-review` (manifest) generated 1 warning
+warning: crates\stream-codecs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-stream-codecs` (manifest) generated 1 warning
+warning: crates\metadata\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-metadata` (manifest) generated 1 warning
+warning: crates\y4m\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-y4m` (manifest) generated 1 warning
+warning: crates\deckcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-deckcraft-format` (manifest) generated 1 warning
+warning: crates\mesh\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mesh` (manifest) generated 1 warning
+warning: crates\xcf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xcf` (manifest) generated 1 warning
+warning: crates\file-formats\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-file-formats` (manifest) generated 1 warning
+warning: crates\ui-macros\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-macros` (manifest) generated 1 warning
+warning: crates\ai\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ai` (manifest) generated 1 warning
+warning: crates\png\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-png` (manifest) generated 1 warning
+warning: crates\plate-test\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-plate-test` (manifest) generated 1 warning
+warning: crates\xtask\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xtask` (manifest) generated 1 warning
+warning: crates\testkit\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-testkit` (manifest) generated 1 warning
+warning: crates\gridcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gridcraft-format` (manifest) generated 1 warning
+warning: crates\svg\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-svg` (manifest) generated 1 warning
+warning: crates\ui-panels\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-panels` (manifest) generated 1 warning
+warning: crates\pdf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pdf` (manifest) generated 1 warning
+warning: crates\cloud-local\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cloud-local` (manifest) generated 1 warning
+warning: crates\media\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-media` (manifest) generated 1 warning
+warning: crates\rtf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-rtf` (manifest) generated 1 warning
+warning: crates\prc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-prc` (manifest) generated 1 warning
+warning: crates\svg-paths\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-svg-paths` (manifest) generated 1 warning
+warning: crates\codepage\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-codepage` (manifest) generated 1 warning
+warning: crates\control-protocol\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-control-protocol` (manifest) generated 1 warning
+warning: crates\pcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pcraft-format` (manifest) generated 1 warning
+warning: crates\doc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-doc` (manifest) generated 1 warning
+warning: crates\zip\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-zip` (manifest) generated 1 warning
+warning: crates\docpath\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-docpath` (manifest) generated 1 warning
+warning: crates\raw\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-raw` (manifest) generated 1 warning
+warning: crates\mesh-ops\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mesh-ops` (manifest) generated 1 warning
+warning: crates\figma-rest\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-figma-rest` (manifest) generated 1 warning
+warning: crates\xls\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xls` (manifest) generated 1 warning
+warning: crates\psd\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-psd` (manifest) generated 1 warning
+warning: crates\gpu-providers\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu-providers` (manifest) generated 1 warning
+warning: crates\xlsx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xlsx` (manifest) generated 1 warning
+warning: crates\update\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-update` (manifest) generated 1 warning
+warning: crates\tcraft\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-tcraft` (manifest) generated 1 warning
+warning: crates\i18n\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-i18n` (manifest) generated 1 warning
+warning: crates\platform\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-platform` (manifest) generated 1 warning
+warning: crates\ber\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ber` (manifest) generated 1 warning
+warning: crates\evm\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-evm` (manifest) generated 1 warning
+warning: crates\ui-contract\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-contract` (manifest) generated 1 warning
+warning: crates\geom\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-geom` (manifest) generated 1 warning
+warning: crates\text\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-text` (manifest) generated 1 warning
+warning: crates\gpu\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu` (manifest) generated 1 warning
+warning: crates\vectorcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-vectorcraft-format` (manifest) generated 1 warning
+warning: crates\web-api\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-web-api` (manifest) generated 1 warning
+warning: crates\designcraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-designcraft-format` (manifest) generated 1 warning
+warning: crates\gainmap\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gainmap` (manifest) generated 1 warning
+warning: crates\docx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-docx` (manifest) generated 1 warning
+warning: crates\cms\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cms` (manifest) generated 1 warning
+warning: crates\audio-dsp\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-audio-dsp` (manifest) generated 1 warning
+warning: crates\file-import\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-file-import` (manifest) generated 1 warning
+warning: crates\control\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-control` (manifest) generated 1 warning
+warning: crates\midi\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-midi` (manifest) generated 1 warning
+warning: crates\press-print\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-press-print` (manifest) generated 1 warning
+warning: crates\usd\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-usd` (manifest) generated 1 warning
+warning: crates\web-host\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-web-host` (manifest) generated 1 warning
+warning: crates\feature-root\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `feature-root` (manifest) generated 1 warning
+warning: crates\media-source\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-media-source` (manifest) generated 1 warning
+warning: crates\flow\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-flow` (manifest) generated 1 warning
+warning: crates\print\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-print` (manifest) generated 1 warning
+warning: crates\ui-gallery\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-gallery` (manifest) generated 1 warning
+warning: crates\vcard\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-vcard` (manifest) generated 1 warning
+warning: crates\markdown\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-markdown` (manifest) generated 1 warning
+warning: crates\dxf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dxf` (manifest) generated 1 warning
+warning: crates\theme\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-theme` (manifest) generated 1 warning
+warning: crates\menu\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-menu` (manifest) generated 1 warning
+warning: crates\time\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-time` (manifest) generated 1 warning
+warning: crates\font-os-windows\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-font-os-windows` (manifest) generated 1 warning
+warning: crates\odf\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-odf` (manifest) generated 1 warning
+warning: crates\theme-editor\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-theme-editor` (manifest) generated 1 warning
+warning: crates\indd\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-indd` (manifest) generated 1 warning
+warning: crates\craft\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft` (manifest) generated 1 warning
+warning: crates\i18n-build\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-i18n-build` (manifest) generated 1 warning
+warning: crates\story-render\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `story-render` (manifest) generated 1 warning
+warning: crates\anicraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-anicraft-format` (manifest) generated 1 warning
+warning: crates\behavior\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-behavior` (manifest) generated 1 warning
+warning: crates\ecproj-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ecproj-format` (manifest) generated 1 warning
+warning: crates\esign\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-esign` (manifest) generated 1 warning
+warning: crates\ui-shell\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-shell` (manifest) generated 1 warning
+warning: crates\tracked\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-tracked` (manifest) generated 1 warning
+warning: crates\assuan\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-assuan` (manifest) generated 1 warning
+warning: crates\macho\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-macho` (manifest) generated 1 warning
+warning: crates\sketch\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sketch` (manifest) generated 1 warning
+warning: crates\jsonc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-jsonc` (manifest) generated 1 warning
+warning: crates\cloud\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cloud` (manifest) generated 1 warning
+warning: crates\crw\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-crw` (manifest) generated 1 warning
+warning: crates\gpu-yuv\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu-yuv` (manifest) generated 1 warning
+warning: crates\sheet\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sheet` (manifest) generated 1 warning
+warning: crates\imaging\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-imaging` (manifest) generated 1 warning
+warning: crates\xfa\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-xfa` (manifest) generated 1 warning
+warning: crates\scopes\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-scopes` (manifest) generated 1 warning
+warning: crates\cfb\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-cfb` (manifest) generated 1 warning
+warning: crates\gcode\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gcode` (manifest) generated 1 warning
+warning: crates\openpgp\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-openpgp` (manifest) generated 1 warning
+warning: crates\i18n-build\tests\consumer\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-i18n-build-consumer` (manifest) generated 1 warning
+warning: crates\exr\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-exr` (manifest) generated 1 warning
+warning: crates\ssip\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ssip` (manifest) generated 1 warning
+warning: crates\fonts-build\tests\consumer\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-fonts-build-consumer` (manifest) generated 1 warning
+warning: crates\color-transform\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-color-transform` (manifest) generated 1 warning
+warning: crates\gzip\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gzip` (manifest) generated 1 warning
+warning: crates\gpu-device\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu-device` (manifest) generated 1 warning
+warning: crates\plist\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-plist` (manifest) generated 1 warning
+warning: crates\java-class\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-java-class` (manifest) generated 1 warning
+warning: crates\idml\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-idml` (manifest) generated 1 warning
+warning: crates\ipc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ipc` (manifest) generated 1 warning
+warning: crates\develop\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-develop` (manifest) generated 1 warning
+warning: crates\pdn\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pdn` (manifest) generated 1 warning
+warning: crates\automation\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-automation` (manifest) generated 1 warning
+warning: crates\csv\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-csv` (manifest) generated 1 warning
+warning: crates\metafile\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-metafile` (manifest) generated 1 warning
+warning: crates\materialx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-materialx` (manifest) generated 1 warning
+warning: crates\dwg\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-dwg` (manifest) generated 1 warning
+warning: crates\ui-canvas\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ui-canvas` (manifest) generated 1 warning
+warning: crates\fcproj-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-fcproj-format` (manifest) generated 1 warning
+warning: crates\smime\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-smime` (manifest) generated 1 warning
+warning: crates\lottie\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-lottie` (manifest) generated 1 warning
+warning: crates\ods\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-ods` (manifest) generated 1 warning
+warning: crates\font-catalog\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-font-catalog` (manifest) generated 1 warning
+warning: crates\scraft-format\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-scraft-format` (manifest) generated 1 warning
+warning: crates\math\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-math` (manifest) generated 1 warning
+warning: crates\raster-codecs\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-raster-codecs` (manifest) generated 1 warning
+warning: crates\pst\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pst` (manifest) generated 1 warning
+warning: crates\font-store\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-font-store` (manifest) generated 1 warning
+warning: crates\settings\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-settings` (manifest) generated 1 warning
+warning: crates\pkcs7\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pkcs7` (manifest) generated 1 warning
+warning: crates\vectordrawable\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-vectordrawable` (manifest) generated 1 warning
+warning: crates\pages\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pages` (manifest) generated 1 warning
+warning: crates\shared-vec\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-shared-vec` (manifest) generated 1 warning
+warning: crates\mcp\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-mcp` (manifest) generated 1 warning
+warning: crates\table\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-table` (manifest) generated 1 warning
+warning: crates\tiff\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-tiff` (manifest) generated 1 warning
+warning: crates\pptx\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-pptx` (manifest) generated 1 warning
+warning: crates\color\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-color` (manifest) generated 1 warning
+warning: crates\gpu-null\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-gpu-null` (manifest) generated 1 warning
+warning: crates\android-res\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-android-res` (manifest) generated 1 warning
+warning: crates\sourcemap\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-sourcemap` (manifest) generated 1 warning
+warning: crates\opc\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-opc` (manifest) generated 1 warning
+warning: crates\http-url\Cargo.toml: unused manifest key `lints.cargo` (may be supported in a future version)
+
+this Cargo does not support nightly features, but if you
+switch to nightly channel you can pass
+`-Zcargo-lints` to enable this feature.
+warning: `craft-http-url` (manifest) generated 1 warning
+warning: patch `egui_demo_lib v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)` was not used in the crate graph
+warning: patch `egui_extras v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)` was not used in the crate graph
+warning: patch `egui_inspection v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)` was not used in the crate graph
+warning: patch `egui_system_font_provider v0.37.0 (https://github.com/storytold/egui.git?rev=932a73b28560acb1a695533307b2cd0d66a42081#932a73b2)` was not used in the crate graph
+help: Check that the patched package version and available features are compatible
+      with the dependency requirements. If the patch has a different version from
+      what is locked in the Cargo.lock file, run `cargo update` to use the new
+      version. This may also occur with an optional dependency that is not enabled.
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.06s
+     Running unittests src\lib.rs (<target>\debug\deps\craft_update-cef205cd096fb26c.exe)

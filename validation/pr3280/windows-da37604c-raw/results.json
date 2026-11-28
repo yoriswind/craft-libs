@@ -1,0 +1,734 @@
+{
+  "source_commit": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+  "source_tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+  "upstream_baseline": "923a3dcf336cb77a8cc218a9a2d10a56417c6b57",
+  "platform": "Windows x86-64 MSVC",
+  "records": [
+    {
+      "file": "00-clippy.txt",
+      "sha256": "73270c89503f5e66f9ef9d5a92943dc70b3d87890d0bbd77cf2f6302c5e7f8f7",
+      "test": null,
+      "argv": [
+        "<cargo>",
+        "clippy",
+        "--no-deps",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--all-targets",
+        "--jobs",
+        "2",
+        "--",
+        "-D",
+        "warnings"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "SCOPED_LINT_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "diff_unchanged": true,
+          "cargo_lock_unchanged": true,
+          "head_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "3527fcb67699b917ed2a8bb5daabbb821b5416006f2de7d8547617b2411c20c4",
+        "RESULT.json": "f3f3d1f3b02a0052ff166b10a7760ec70037972ab4a02415c7b0fff60e2733a7",
+        "stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr.log": "cc1fff70f2448e1742bebcc0995f9c9d58443ed318609db2c655854748d76e4d"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "stderr": "6e1c8e78ad66777baac5ec3f8ee16ac9bd2ca52a4dfe1c24f259ca7c5b676d37"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<checkout>": 1
+        }
+      },
+      "selected_passed_failed_ignored": null
+    },
+    {
+      "file": "01-msi-removal-install.txt",
+      "sha256": "0709f84eaf2e014f595f272aac18a61a81bceb1714aaefdf919ff0d374950231",
+      "test": "msi_migrate::tests::a_move_stops_after_failed_removal_and_never_rolls_back_a_successful_install",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "msi_migrate::tests::a_move_stops_after_failed_removal_and_never_rolls_back_a_successful_install",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_FAILED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 125,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "cargo_lock_unchanged": true,
+          "head_unchanged": true,
+          "diff_unchanged": true
+        },
+        "wrapper_limitation": "The sole verified owned VCTIP.EXE remained after Cargo/drain. Cargo0 and one test pass; wrapper125 is not a clean wrapper pass. Final job closed with zero active owned processes and matching readers.",
+        "member_observation": [
+          {
+            "stage": "after_root",
+            "active_count": 1,
+            "members": [
+              {
+                "image": "VCTIP.EXE",
+                "status": "verified_owned_member"
+              }
+            ]
+          },
+          {
+            "stage": "after_drain",
+            "active_count": 1,
+            "members": [
+              {
+                "image": "VCTIP.EXE",
+                "status": "verified_owned_member"
+              }
+            ]
+          }
+        ]
+      },
+      "original_hashes": {
+        "START.json": "5a38208cd73312fbb80664ebc3451282f7ee26a1d6e6b253057fd1e0b334b961",
+        "RESULT.json": "6a8d8c74f8134f98a8db970af57eb77e063fe3fa8d2c02f64b6c281932f5ecb1",
+        "stdout.log": "755d397c831e474920aab6ea2cf2207dd3c2a58fd2237968bcb353f6a522363a",
+        "stderr.log": "8146da77e2e3e1a9025b60e9781f2af71590aa30175e630b0cdfcfbfbf479e0f"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "755d397c831e474920aab6ea2cf2207dd3c2a58fd2237968bcb353f6a522363a",
+        "stderr": "25273479e3fd47c51af25567b24ce4aa0b75e06527491d86377a6bf870ab6a94"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<checkout>": 22,
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "02-msi-rollback.txt",
+      "sha256": "1aba7e501f56d18dc421dd61fcf05a03c67721215d4dc71714f91b8d63fd039f",
+      "test": "msi_migrate::tests::a_failed_move_keeps_the_install_reason_and_the_rollback_outcome",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "msi_migrate::tests::a_failed_move_keeps_the_install_reason_and_the_rollback_outcome",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "diff_unchanged": true,
+          "cargo_lock_unchanged": true,
+          "head_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "b37424c542ff53a0b076e187ac589e594a07ea6a251766705f4a2979b6a1aa53",
+        "RESULT.json": "340683ac648bf5dc26b03897b14ad2f383efcc8d80d76a05f130ebf8a0b36976",
+        "stdout.log": "295b4922a617b4b9c10e3af42113fc333e3deaa0121926f901255eb6c8a4ca8c",
+        "stderr.log": "a3fd8eed939c7924c1f968d0b6efcfa3e8b034c5f57523d5e96fd27e0ab974e1"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "295b4922a617b4b9c10e3af42113fc333e3deaa0121926f901255eb6c8a4ca8c",
+        "stderr": "872137c76f59ad3affd78aa05e0814511f5d0bac9ed4d948e0e7cc4baf9f2f65"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "03-installer-status-log.txt",
+      "sha256": "a7326619b4048a064fe7eff04a68459df5f592caed4798a42cde792885e0d142",
+      "test": "install::windows::tests::installer_status_distinguishes_cancel_and_keeps_failure_log_context",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "install::windows::tests::installer_status_distinguishes_cancel_and_keeps_failure_log_context",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "head_unchanged": true,
+          "diff_unchanged": true,
+          "cargo_lock_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "4e6a01197f8db548302306cfee7235e375813522e8890e3ba08434c632ea305a",
+        "RESULT.json": "f511d258c09466f001e7bffde05e8800a35a84a297cebc300a3a2f3792fcfff9",
+        "stdout.log": "5c23b82b8a7a7f2e25672bc32ef378aef79e791b366ff56bb46cf46738259cca",
+        "stderr.log": "d16ccdab6131bece4a824580f5f222af3bfe38e0651792072636e2194d043617"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "5c23b82b8a7a7f2e25672bc32ef378aef79e791b366ff56bb46cf46738259cca",
+        "stderr": "464582df0129d86faa9062b3f43b74a621e14567dd0e64eb02315d17673e9832"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "04-waiting-cancellation.txt",
+      "sha256": "943f1998a4efec8e79aa0e9c6c746e09e6fe60de4ace971be5393bca832597d6",
+      "test": "install::windows::tests::a_cancelled_waiting_msi_never_starts_its_installer",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "install::windows::tests::a_cancelled_waiting_msi_never_starts_its_installer",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "cargo_lock_unchanged": true,
+          "head_unchanged": true,
+          "diff_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "cfb3de73e3af1b7084db13e2dc055224cb9b24d81449c870092df91d628bd925",
+        "RESULT.json": "29b817ba35ad959dd70d88631414ac4ba83e5b1abeaa1c2bd353af1eed754e57",
+        "stdout.log": "4f87d5d8247bb8d2c7d4df4fbe04244824002c5ff04a827395ed2197ec97d196",
+        "stderr.log": "846574f7776f857a9e5979bc0b2a733a18bb00a4b61353f9e54b9151d1f9f88c"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "4f87d5d8247bb8d2c7d4df4fbe04244824002c5ff04a827395ed2197ec97d196",
+        "stderr": "fe37d051b5ec21b57e2280b28fc1562ffb03101cfdeb5ca633475e84b253fb81"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "05-msi-context.txt",
+      "sha256": "96b5033ca821e9c0a7a2f9e14a9f58b1fb320bc5c2f87fc809299e049b7d065d",
+      "test": "msi_context::tests::unavailable_context_never_becomes_a_fresh_install",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "msi_context::tests::unavailable_context_never_becomes_a_fresh_install",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "head_unchanged": true,
+          "cargo_lock_unchanged": true,
+          "diff_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "7d90fec6ca36e7dbbfcf5a4c627bc0c6fb9d7370f37ba79b199fa9f28b8020a6",
+        "RESULT.json": "7d0722937d7ef38457c7e64f4b6b16f6dd2b3b02435afa1e4039c263acb2ea57",
+        "stdout.log": "5be2ca22334f590e1915e264cb26ceaf4b29fcc88547ef883d48b6117dddc720",
+        "stderr.log": "239c0e4570d295d15b36f89edaf34d051885fff9f0fadbb2ade6e5ec7c791bcc"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "5be2ca22334f590e1915e264cb26ceaf4b29fcc88547ef883d48b6117dddc720",
+        "stderr": "eb57dba6e2dbc4a32dcfeea3624ccec5fecb591cdc5039eb447d7898fbd0adcd"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "06-msi-other-context.txt",
+      "sha256": "3cc1fd7d65d808ab30cfc325e29cab3177e346d7ab68eaf65041dd3a4f441b6b",
+      "test": "msi_copy::tests::a_registration_in_the_other_context_is_another_copys_and_stops_the_update",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "msi_copy::tests::a_registration_in_the_other_context_is_another_copys_and_stops_the_update",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "head_unchanged": true,
+          "diff_unchanged": true,
+          "cargo_lock_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "4110e469567172aaec936eb5d185c809ecefd5e43a1fee8cf14a783aa39b4ce1",
+        "RESULT.json": "625e4e5051835d487a1f50476213f86da9125b0a86907118d22eccaa1099c133",
+        "stdout.log": "ebf6f1f6762a9485b0657b0eacf2eb597765ef6a1bae7c5d736e6a168a24f244",
+        "stderr.log": "6da4235d025ff765cc8115efb169ae91d16b0fbe2ecc4af2865ebc63f9f71d1c"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "ebf6f1f6762a9485b0657b0eacf2eb597765ef6a1bae7c5d736e6a168a24f244",
+        "stderr": "808b7b9c20e9b5b0bbf518505f50efb589e40e96507e12dfb80da1a7070cb6b7"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "07-msi-registration-count.txt",
+      "sha256": "6f103e6fc88628aa724c718aa6ac259e74af9b67c1c41ccf6672b632ed38e6aa",
+      "test": "msi_copy::tests::the_update_stops_unless_exactly_one_product_is_registered",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "msi_copy::tests::the_update_stops_unless_exactly_one_product_is_registered",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "cargo_lock_unchanged": true,
+          "diff_unchanged": true,
+          "head_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "4675412354c7b6c49d1fb07047e329537dcb4024ccb1dd00972e1124df53286a",
+        "RESULT.json": "ffe4ea92f4d362beefe365037d42f5c66138e0c58ea02177ba4441ca4f53f635",
+        "stdout.log": "f21489293bf386787477438a0f08c86b8074a138ec771df389da8aea600e5750",
+        "stderr.log": "e55ec55f7a8a521da64e85bfbeb8e26c6f2527f4ddbe8f3d192f4e41e8284e92"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "f21489293bf386787477438a0f08c86b8074a138ec771df389da8aea600e5750",
+        "stderr": "1202eceaf8d141959687c0fc3ffc1471a22f6f6139ed1ed999019b953b332c08"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "08-restart-reload.txt",
+      "sha256": "95919349d0d1320e9627c09c44684b0b845d153178bf0c3c01ee0765fb43b84a",
+      "test": "self_update::helper::reason_tests::translatable_update_failure_pair_survives_reload_and_done",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "self_update::helper::reason_tests::translatable_update_failure_pair_survives_reload_and_done",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "cargo_lock_unchanged": true,
+          "head_unchanged": true,
+          "diff_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "4fee3c9d9db4b87cb7875d7af49fe2ac8a236afe3634d6e641e7ab0282f8e920",
+        "RESULT.json": "32465efe364b0070c482f3e7b6e653c9935d04a4ae2e8bbaaa6fca1708c50ac6",
+        "stdout.log": "54c80c69aae7cc878411aae1a715cff1677c9d63ead8d6d156893a4072115576",
+        "stderr.log": "239c0e4570d295d15b36f89edaf34d051885fff9f0fadbb2ade6e5ec7c791bcc"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "54c80c69aae7cc878411aae1a715cff1677c9d63ead8d6d156893a4072115576",
+        "stderr": "eb57dba6e2dbc4a32dcfeea3624ccec5fecb591cdc5039eb447d7898fbd0adcd"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "09-restart-plaintext-fallback.txt",
+      "sha256": "0160199d57bbbf1b9e4e2b96c73756c77c5a270aebba12681046f96d1e9dc2ea",
+      "test": "self_update::helper::reason_tests::translatable_update_failure_keeps_legacy_bounds_and_opaque_text",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "self_update::helper::reason_tests::translatable_update_failure_keeps_legacy_bounds_and_opaque_text",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "head_unchanged": true,
+          "diff_unchanged": true,
+          "cargo_lock_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "b9a5194ead9bc01c03a2bdee4d8402252c3cb54a6b5703d31a7ed95edd5989e4",
+        "RESULT.json": "3ed8ec7d452e6bff34d5ccab764b1d0065b1b6556027ad03e7fbfc565954fa66",
+        "stdout.log": "485785951aeae90289b8dcc056774557b96f71adc1500337f258a93b650530f2",
+        "stderr.log": "867f9394900504c1769a43f557eb914f15d3a56357e88b32dca6c81e787bb84c"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "485785951aeae90289b8dcc056774557b96f71adc1500337f258a93b650530f2",
+        "stderr": "cdc9f5f75342eba98807c5f13bdaae2e1d512e2f4217d9a457a4fcc6cad5c908"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    },
+    {
+      "file": "10-restart-structured-reason.txt",
+      "sha256": "d8fdf34da904036012c2cc8090336655b4f9d18c716c636012091af0e32e02e0",
+      "test": "self_update::tests::restart_reasons_remain_structured_until_start",
+      "argv": [
+        "<cargo>",
+        "test",
+        "--locked",
+        "-p",
+        "craft-update",
+        "--features",
+        "screen-testing",
+        "--lib",
+        "--jobs",
+        "2",
+        "self_update::tests::restart_reasons_remain_structured_until_start",
+        "--",
+        "--test-threads=1",
+        "--exact"
+      ],
+      "head": "da37604cce55d6a235c8e83f9ebd3101b2514064",
+      "tree": "d8483f1a4d509a2781fddee981fb22a8f9822a7f",
+      "actual_result_fields": {
+        "status": "FOCUSED_TEST_PASSED",
+        "cargo_exit_code": 0,
+        "wrapper_exit_code": 0,
+        "owned_job_closed": true,
+        "owned_job_active_processes": 0,
+        "matching_reader_count": 0,
+        "source_checks": {
+          "diff_unchanged": true,
+          "head_unchanged": true,
+          "cargo_lock_unchanged": true
+        }
+      },
+      "original_hashes": {
+        "START.json": "b4bdab09046b69babf7117094cafd3ded5b69d52b27981d858172cd5352c352c",
+        "RESULT.json": "7ecb3b42a594ea16f1a3af22642985883cdaff81fff4da57f1d878e0a0ed7905",
+        "stdout.log": "699e538aff9e0b78ad8f531b5bd17451d83db3ee1732e06688d5665f0f672d8e",
+        "stderr.log": "867f9394900504c1769a43f557eb914f15d3a56357e88b32dca6c81e787bb84c"
+      },
+      "sanitized_stream_hashes": {
+        "stdout": "699e538aff9e0b78ad8f531b5bd17451d83db3ee1732e06688d5665f0f672d8e",
+        "stderr": "cdc9f5f75342eba98807c5f13bdaae2e1d512e2f4217d9a457a4fcc6cad5c908"
+      },
+      "redaction_counts": {
+        "stdout": {},
+        "stderr": {
+          "<target>": 1
+        }
+      },
+      "selected_passed_failed_ignored": {
+        "selected": 1,
+        "passed": 1,
+        "failed": 0,
+        "ignored": 0
+      }
+    }
+  ],
+  "source_binding_sha256": {
+    "crates/update/src/lib.rs": "8ed9bfd0a5279dbf6bcff7314e5d1b8f49ca2ca970dfc33071e4aabb9c3aef41",
+    "crates/update/src/manifest.rs": "b12f9716f2fb5557295dc2e05c8ea85fbcf976bcbbc5b918d7041604cd7d7d2a",
+    "crates/update/src/proxy.rs": "f5a2f112c6d1a208dd3dd395d19a8670d6ddae6a6670bf1596a9f2f9db77691e",
+    "crates/update/assets/launcher-catalog-public-key.pem": "089e4c8993fe58541d228feb171c71e374351499a46f2c1f026268ad2af41c6a",
+    "crates/update/src/install/tests.rs": "ce8ac6922e78a12ec66688b7c28d5a22154de6377e8b5e4da30beb8d40365ecb",
+    "crates/update/src/queue.rs": "c39e722eb9dc4afd9d7d59f8e7ead1a40bff66c4f2df8637541696de90fcd353",
+    "crates/update/src/updater.rs": "ca9c55267f64862673e720f49924a5f2f93bb05bb1dec1396fa265ddcc647179",
+    "crates/update/src/detect/tests.rs": "aae78bfe8836d7dcddb94314c1bb78c66676aaaad143b7902b03952b0055464e",
+    "crates/update/src/status.rs": "8f0bb08cae0e24ed4d31f00d82f21863331fed3d4d7e6714f97c09591741723d",
+    "crates/update/src/install/macos.rs": "a4c02f7f85d67425c5bae45c3b4e9222fcb35506d9bf2c2c2bed2b4b8bfb1e7e",
+    "crates/update/Cargo.toml": "5ba06faf1da4a6ce4dd817e12df0d9a21828442a338b0d890f7e9cf42b67bfdb",
+    "crates/update/src/platform.rs": "407ced442f236b570e7c6f99f1ee1770e1051e078f411988f2d5f1c0946e7519",
+    "crates/update/src/source.rs": "ed774b6bd131860a0a6571ab67198e21f245fb1e8dc0c20b5e56e0dd256298c1",
+    "crates/update/src/stack_dialogs.rs": "41d8a22582b4fa346b3d314df04f7fa8d401a37abb8b1bb9d7dcf688228670c5",
+    "crates/update/src/msi_migrate.rs": "1f65973edaeaceca526fa15bfb84b3d38f1dc6aa10e0475a657a9d0f6674c449",
+    "crates/update/src/self_update/helper.rs": "7053a7263abfa4bf16ce8899afd65bff4fdbf53493790cba8a1f391ea4ec2403",
+    "crates/update/src/http.rs": "68a61b8a31e11e0b4c82474e6585b14793a6e22bae6bc5f1791c48f3387eb534",
+    "crates/update/tests/https_only.rs": "c4c99fe1c091d58c8445b5a0cfa5e13e8a62ec7e235e58d371763b1c356dd6f6",
+    "crates/update/src/desktop_entry.rs": "8cdff0dc440304d4ba19518b343a9e5e63e8c7b84cae15e9f5c10073f7b6282c",
+    "crates/update/src/install/tree.rs": "106ea7a4b9922d8bdcc1d99bac9c93d3148cff069a0bb16383b3f01ecbc0d014",
+    "crates/update/src/install/freebsd.rs": "33219bbeadaf9205b80483f61da64c8e2d23b53a487b6ba7d59a9d84487ed989",
+    "crates/update/src/suite.rs": "8c67b079392b90be99d1f13f003d983db7ec3f5bf44cc150f442b232c05efa6a",
+    "crates/update/src/stack_dialogs/stories.rs": "a7caecfbf6c2b1c56ee10e89f21c1e13ac98497a99ec321b1d0b885638a9dd5d",
+    "crates/update/src/paths.rs": "94a93e4ef79e10eb32609207b297eaf8bc9d952e984a80db319ae4fd6bb1904c",
+    "crates/update/src/self_update.rs": "03e1b8765cda37f5b528758bdecabeb87b48017373eb2cf8d27efb0c21801bb1",
+    "crates/update/src/install/windows.rs": "a66b4a0ce4d8d7018a7ac69f46781141bf722c1f8483482a10ecf6d59bb62e95",
+    "crates/update/src/http/tests.rs": "b2c95c1600509e97cc2acb4be5a3310b2cb52de5afeb10735a963bdcabc9b1ec",
+    "crates/update/src/install/linux.rs": "41612443efbd976eef2cf710cf0ac0572a912ac202d584b85586c8b67c83031a",
+    "crates/update/src/self_update/replace.rs": "a85211aa0c9da47da4e51dd5b683b34dd37ed8942fe5208362dc4e6f5ea90702",
+    "crates/update/src/install.rs": "257e015335da50383e83f4a3cf1dc6398cf95a299c21eba9952f0dc01415b0ad",
+    "crates/update/src/detect/linux.rs": "2926315042e9bcaf34e1d7c66075974da0fce1d2de523abce7910beef170eca4",
+    "crates/update/src/release.rs": "fc565d7da4b543ae6fd70b26e1015673ca3d898a9a845a63924dc8976c7c56ba",
+    "crates/update/src/translate.rs": "776a796429113b86583798a26415279adc8c07426e42a962bbd51284b6304acb",
+    "crates/update/src/portable/tests.rs": "eda890892e4beb0fc15cedf1e3a661fe85194fc490c7c03723c269bb39585089",
+    "crates/update/src/updater/tests.rs": "dfd63f829e4df7cf9762f22fd5ec8732d1c6970388a5bc30c302174a1e9a3964",
+    "crates/update/src/self_update/relaunch.rs": "db7b057865ed67f4140545697982f37b28ebbee1c003c607d8eaee7ebc3f669c",
+    "crates/update/tests/it/update.rs": "fc7c917dac37ececd35da2125d3e2c3d238533132d304ab474416a2ac2ad957a",
+    "crates/update/src/process.rs": "71030b487a563b058abd74734919a93b25e172b0738b5d7b04e2ca8a5b3c97ef",
+    "crates/update/src/detect/windows.rs": "917d925f17549913a6f757c6172a4e81f29a5f5e37eabb2b96221901a1e42975",
+    "crates/update/src/queue/tests.rs": "86c3a698fcc6940cf440d40ad4124d2a2f83b025122f6b2d481a2edba0c42755",
+    "crates/update/src/detect/macos.rs": "5e48be7aaf474bfca3884c92070b0d866c66eecb21a2706c55b36427ed937c95",
+    "crates/update/src/folders.rs": "da486397217194d4be53e560d113f1e6bcf914c7591b1e8da74e3e03cf0a79b4",
+    "crates/update/src/distro.rs": "0b8bc375891010aec49454bd619f27cb14584bdd558a0c442e374a758ae2f401",
+    "crates/update/src/version.rs": "42af93bc095bb5d112c26013163ccc8800a475d1b35f26d0ec4ae8f3b207d5d1",
+    "crates/update/src/detect.rs": "ec2a8ddf9aac6c8e0db870ba319dbb365cf98418cfb2ff35b1307b74e53fb7ea",
+    "crates/update/src/self_update/tests.rs": "e7745f6fcdeda6498e68bcdf3103c7d16474b7c745292293ba3a93ceff80ee7e",
+    "crates/update/src/time.rs": "65907cf962b64d854be8cd9241b96420d286e4a7ba8e6686160c8bf57427b5b4",
+    "crates/update/src/msi_context.rs": "8a7872abb631255db58c07235bf4046f6325745c10e621eaab0fc3efa42ae2cf",
+    "crates/update/src/portable.rs": "4ee3714d02edc6bf6181e4a3196e877eaa5434111ebc354af26371ec1906d728",
+    "crates/update/tests/it/main.rs": "6f2d07d7e7549a6368c6d9503497fee269c37a664de772e59799adaa550f3429",
+    "crates/update/src/packages.rs": "c9cd325832255e0dcad8e59e5f1d9fbbf49681b432f76a72bf9c1818a6f143ac",
+    "crates/update/src/pins.rs": "c2421d77c24e02d2bb66299cdbbde34e8877fb9781790ecc6102c59ef69ee250",
+    "crates/update/src/self_update/detect.rs": "42463c5c652619635f7e265203308b79496f8f494aaf6b180092a41dabdff8ab",
+    "crates/update/src/app.rs": "6cb3ddf7df29868edd8524cc66746b82bbaab4d23c20b19b315fae09dca79dc3",
+    "crates/update/src/msi_copy.rs": "18b76ebd3352dbd4c3406765cfdeb99061628446298c6d05d557591027d65c37",
+    "crates/update/src/protocol.rs": "1c25c91158d1982da550f8283d23e277f41df450a606b9a55363077d5870454a",
+    "crates/update/src/catalog.rs": "a7eec09c7878a09f110292cde55e4e348012cb52952ae66848bd28b9d41629a2",
+    "crates/update/src/detect/freebsd.rs": "320b160b46f2d5c70d588aa159ff9c71d5d92aa228148c57598aa6ebc0cb0541"
+  },
+  "dependency_control_binding_sha256": {
+    "Cargo.toml": "fb70f3ba219d61eda5e4877f3bdb171b47beee0fde0b2cae0c47c9437818287e",
+    "Cargo.lock": "0893f8c9256dfc233e2db1de4ad04280cfa75f7f48183a6669389591d67ad89c",
+    "crates/update/Cargo.toml": "5ba06faf1da4a6ce4dd817e12df0d9a21828442a338b0d890f7e9cf42b67bfdb",
+    "AGENTS.md": "ef9874c4f00b583828f628d0ea8afe87f43d2bbf62dfe8aec9115f482e6c4b85",
+    "rustfmt.toml": "1b51e53edb3571229e84540b9b08514fb23d8c8d3225e8b984773f5c36eaa906"
+  },
+  "redactions": "Absolute checkout/toolchain/target/workspace/home roots replaced by semantic placeholders. Cargo executable absolute path is <cargo>. Result projection omits process IDs, machine identifiers, personal paths and unrelated control state. No stdout/stderr line omitted; original stream line endings retained. Credential-pattern substitutions would be counted explicitly.",
+  "scope": "Previously executed records only; no test rerun, native job or public mutation. Ten positive test selections, strict Cargo0/wrapper0, first focused Cargo0/wrapper125, other nine0/0. Not reviewer approval."
+}
