@@ -1,0 +1,5892 @@
+{
+  "contrast": "Standard",
+  "density": "Comfortable",
+  "fixturePassesInFinalFrame": 1,
+  "focus": 12219946935932392198,
+  "frameTime": 0.13333333333333333,
+  "mode": "Light",
+  "nodes": [
+    {
+      "bounds": null,
+      "children": [
+        3583940557384272902
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4450232573122604546,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11571093366296942054
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17360924916081724419,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10135453743331176232
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8504261039089608708,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2895373008862681400
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3583940557384272902,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        9559172068625484992
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16868240676868789255,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 17471167858600002056,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Unknown",
+      "value": null
+    },
+    {
+      "bounds": [
+        583.5,
+        354.0,
+        596.25,
+        370.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5120156572993385479,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    },
+    {
+      "bounds": null,
+      "children": [
+        11891198912542328691
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7092899903345153030,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15008334847930143851
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11217498969048426505,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8542546130187294964,
+        15985303166729056760
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13492527210676080648,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        261.0,
+        767.03125,
+        291.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1520213208040315405,
+      "label": "Add to Swatches",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": [
+        741.9375,
+        504.0,
+        754.6875,
+        520.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15142114687889693198,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    },
+    {
+      "bounds": null,
+      "children": [
+        7128764089274037723
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15127367713150057999,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1865026923629608677
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2507095115438033936,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15599741752668162441,
+        10381843713876781761
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13980783941514714642,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3642570736263017981
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13468948487000390675,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6577936231656026786
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14368757502166724116,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13622590460864738865
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4557020638829842962,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5197722592705553431,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        543.3125,
+        425.0,
+        618.5625,
+        440.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10571907639950305304,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0.00000001"
+    },
+    {
+      "bounds": null,
+      "children": [
+        15127367713150057999
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3389748932912857113,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        189.0,
+        434.0,
+        489.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 8618376967398980123,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Unknown",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        311.0,
+        567.5,
+        326.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4694942816277491230,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "115"
+    },
+    {
+      "bounds": [
+        544.9375,
+        461.5,
+        618.9375,
+        491.5
+      ],
+      "children": [
+        2847930723394023588
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 15798217565961262110,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "2.5"
+    },
+    {
+      "bounds": null,
+      "children": [
+        17357749676397755666
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1738259325037105183,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11217498969048426505
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14890188312558993952,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        189.0,
+        767.03125,
+        291.0
+      ],
+      "children": [
+        4557020638829842962
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7926055483328552487,
+      "label": "Actions",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7278363491325008053,
+        16633039033516770664,
+        726882622884895460
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14713557674379392040,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10610977974437834043
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5609319360860759080,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3231913943425176959
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2237152852754167850,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8000138424296389899
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7779059559431553576,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16088253488349451078
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13586643762145813548,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        9941077525457017066
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3062787453134085681,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4532335516131588552,
+        3331801193594601780,
+        1520213208040315405
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13622590460864738865,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4596725692644294746
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7157427009154507827,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        671.1875,
+        318.0,
+        681.84375,
+        334.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 796694241989258291,
+      "label": "Lightness",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Lightness"
+    },
+    {
+      "bounds": null,
+      "children": [
+        16198476739677360606
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17748898446460875320,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4554748860829150267,
+        11232613520956043979,
+        1738259325037105183
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1321236818343472185,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7976290895851916563
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9603169846807010874,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        189.0,
+        626.9375,
+        295.0
+      ],
+      "children": [
+        10564256807948008834,
+        4070828577057946392
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4554748860829150267,
+      "label": "New color",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Image",
+      "value": "#00ff005e"
+    },
+    {
+      "bounds": null,
+      "children": [
+        9059505621305311508
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 812700188291763773,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16038155189759379378
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6804376178574822461,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7779059559431553576
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6524071327331510846,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13492527210676080648
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10137601879648327231,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7894155359067279325
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11317300353949571651,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8024063215530182965
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14824224073637250116,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        519.28125,
+        432.0,
+        530.9375,
+        448.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16281714074500173893,
+      "label": "Red",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Red"
+    },
+    {
+      "bounds": null,
+      "children": [
+        14930169696980462874
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18337968012323893830,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1385221048361666629,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11444147138689607990
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10103097186483916872,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        526.0,
+        533.5,
+        573.15625,
+        563.5
+      ],
+      "children": [
+        16142367262461578390
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 3722691978064876617,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "00FF00"
+    },
+    {
+      "bounds": [
+        666.9375,
+        497.0,
+        735.9375,
+        527.0
+      ],
+      "children": [
+        5306903602014362071,
+        18361337720788732659,
+        1385221048361666629
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5184585461522989129,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        189.0,
+        434.0,
+        489.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14114592603919212619,
+      "label": "Saturation and brightness X",
+      "labelledBy": [],
+      "numericValue": 110.0,
+      "role": "Slider",
+      "value": "110"
+    },
+    {
+      "bounds": null,
+      "children": [
+        6366059224103177391
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7578221495280596556,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1305889524524374361
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8738870400571281485,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17785432354850043634
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14089934617006210126,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11360266271436038736,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        109756499780220213,
+        736597307300119654
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4596725692644294746,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        311.5,
+        569.5,
+        341.5
+      ],
+      "children": [
+        199246382606163058
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 5217618071617984090,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "115"
+    },
+    {
+      "bounds": [
+        669.84375,
+        540.0,
+        681.84375,
+        556.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9913066119750241373,
+      "label": "Black",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Black"
+    },
+    {
+      "bounds": [
+        695.84375,
+        461.5,
+        727.9375,
+        491.5
+      ],
+      "children": [
+        2668623682486167862
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 11031008807236247138,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "0"
+    },
+    {
+      "bounds": [
+        444.0,
+        189.0,
+        478.0,
+        489.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 736597307300119654,
+      "label": "Hue",
+      "labelledBy": [],
+      "numericValue": 114.54545593261719,
+      "role": "Slider",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4420747906258090384
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10056264051202478183,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8708179986628571049
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6827601370674603113,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8997125724368562625
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15008334847930143851,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        383.0,
+        567.5,
+        398.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2694369911060263022,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "250"
+    },
+    {
+      "bounds": null,
+      "children": [
+        11797346725308769577
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1703590443705988719,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14368757502166724116
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3238126969597877360,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        519.15625,
+        390.0,
+        530.9375,
+        406.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8450760784485238385,
+      "label": "Brightness",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Brightness"
+    },
+    {
+      "bounds": [
+        545.9375,
+        319.0,
+        568.463134765625,
+        334.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 199246382606163058,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "115"
+    },
+    {
+      "bounds": [
+        518.0,
+        468.0,
+        530.9375,
+        484.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8458751725966427762,
+      "label": "Green",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Green"
+    },
+    {
+      "bounds": [
+        536.9375,
+        497.0,
+        626.9375,
+        527.0
+      ],
+      "children": [
+        5699968597661008661
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10522965471247858799,
+      "label": "Blue",
+      "labelledBy": [
+        15717847291465854450
+      ],
+      "numericValue": -0.25,
+      "role": "SpinButton",
+      "value": "-0.25"
+    },
+    {
+      "bounds": [
+        134.0,
+        138.0,
+        767.03125,
+        172.0
+      ],
+      "children": [
+        8207488951999708607
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17314683602352243317,
+      "label": "Float",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Heading",
+      "value": null
+    },
+    {
+      "bounds": [
+        565.0,
+        223.0,
+        579.0,
+        237.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11401374212781353589,
+      "label": "Out of gamut for printing: click for the nearest printable color",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "ColorWell",
+      "value": "#6db92f5e"
+    },
+    {
+      "bounds": null,
+      "children": [
+        11353156288469695373,
+        12015592514054810433
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6081510125097332342,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.3125,
+        433.0,
+        618.838134765625,
+        448.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17160863967569975928,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0.00000001"
+    },
+    {
+      "bounds": [
+        695.84375,
+        347.5,
+        727.9375,
+        377.5
+      ],
+      "children": [
+        16698873585684107963
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 11039655730808312439,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "-161"
+    },
+    {
+      "bounds": null,
+      "children": [
+        567912783407157618,
+        16455478029965066615
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 442240793484643962,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        497.5,
+        727.9375,
+        527.5
+      ],
+      "children": [
+        13835723340543668456
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 1691232956201331319,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "100"
+    },
+    {
+      "bounds": null,
+      "children": [
+        14890188312558993952
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8439856849943491196,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2181229753872553189
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4376798825875306621,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        533.5,
+        727.9375,
+        563.5
+      ],
+      "children": [
+        557302429665329643
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 17556388206816239224,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        10137601879648327231
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1513852246167519871,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11039655730808312439
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12470201168124992132,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13503090968316317046
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5138045049691325062,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        526.0,
+        533.0,
+        571.15625,
+        548.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9892901951259093128,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "00FF00"
+    },
+    {
+      "bounds": null,
+      "children": [
+        15019224812983181150
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8735465087938252425,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        975175059424005886,
+        10429287969357225900
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16133084702914069132,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        347.5,
+        569.5,
+        377.5
+      ],
+      "children": [
+        10445353048027487615
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 17047860096414721166,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "110"
+    },
+    {
+      "bounds": null,
+      "children": [
+        15065151950074949562
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12543810741715648656,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2034909097003485049
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14500441934987636370,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        536.9375,
+        461.0,
+        626.9375,
+        491.0
+      ],
+      "children": [
+        16281503913762476422
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7040887473647122067,
+      "label": "Green",
+      "labelledBy": [
+        8458751725966427762
+      ],
+      "numericValue": 2.5,
+      "role": "SpinButton",
+      "value": "2.5"
+    },
+    {
+      "bounds": [
+        546.9375,
+        391.0,
+        569.463134765625,
+        406.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14719218331075158677,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "250"
+    },
+    {
+      "bounds": null,
+      "children": [
+        8618376967398980123,
+        8008821813312479105
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14289258547836404886,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        526.0,
+        541.0,
+        570.525634765625,
+        556.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16142367262461578390,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "00FF00"
+    },
+    {
+      "bounds": [
+        536.9375,
+        425.0,
+        626.9375,
+        455.0
+      ],
+      "children": [
+        10571907639950305304
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13275615946363460248,
+      "label": "Red",
+      "labelledBy": [
+        16281714074500173893
+      ],
+      "numericValue": 9.99999993922529e-9,
+      "role": "SpinButton",
+      "value": "0.00000001"
+    },
+    {
+      "bounds": [
+        565.0,
+        206.0,
+        579.0,
+        237.0
+      ],
+      "children": [
+        2045093031868253454
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17072603615915106459,
+      "label": "Out of gamut for printing: click for the nearest printable color",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        563.125,
+        505.0,
+        600.650634765625,
+        520.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16673995585686458527,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "-0.25"
+    },
+    {
+      "bounds": [
+        670.53125,
+        504.0,
+        681.84375,
+        520.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3119247485991255712,
+      "label": "Yellow",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Yellow"
+    },
+    {
+      "bounds": null,
+      "children": [
+        16133084702914069132
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11497680244939092641,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4199767311686983629
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6577936231656026786,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7850283422915091817
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8509316584939967650,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        570.65625,
+        469.0,
+        593.181884765625,
+        484.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2847930723394023588,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "2.5"
+    },
+    {
+      "bounds": null,
+      "children": [
+        796694241989258291
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5596605347980019877,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1888457155237206992
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14662899842973940904,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        383.5,
+        569.5,
+        413.5
+      ],
+      "children": [
+        14719218331075158677
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 13423291809225595562,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "250"
+    },
+    {
+      "bounds": [
+        536.9375,
+        347.0,
+        577.5,
+        377.0
+      ],
+      "children": [
+        14861442365390466943
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13126027233763963563,
+      "label": "Saturation",
+      "labelledBy": [
+        8708179986628571049
+      ],
+      "numericValue": 110.0,
+      "role": "SpinButton",
+      "value": "110"
+    },
+    {
+      "bounds": [
+        712.875,
+        433.0,
+        727.400634765625,
+        448.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5084011669868603562,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "51"
+    },
+    {
+      "bounds": [
+        666.9375,
+        383.0,
+        735.9375,
+        413.0
+      ],
+      "children": [
+        2231588801606459312,
+        565300455101572440,
+        5197722592705553431
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6366059224103177391,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        533.0,
+        735.9375,
+        563.0
+      ],
+      "children": [
+        9972619971278240150
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5224120323693566130,
+      "label": "Black",
+      "labelledBy": [
+        9913066119750241373
+      ],
+      "numericValue": 0.0,
+      "role": "SpinButton",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        10056264051202478183
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2311665248484980403,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        12088829537918977439
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3458892803997516468,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6611457892541321566
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7278363491325008053,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7926055483328552487
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13503319377131027637,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        497.0,
+        718.40625,
+        512.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3088373079610922167,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "100"
+    },
+    {
+      "bounds": [
+        696.84375,
+        355.0,
+        726.369384765625,
+        370.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16698873585684107963,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "-161"
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 707367725870717631,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.03125,
+        318.0,
+        530.9375,
+        334.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9559172068625484992,
+      "label": "Hue",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Hue"
+    },
+    {
+      "bounds": null,
+      "children": [
+        7903525049561109487
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10381843713876781761,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        311.5,
+        727.9375,
+        341.5
+      ],
+      "children": [
+        740377027908247367
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 6443088596760624835,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "195"
+    },
+    {
+      "bounds": null,
+      "children": [
+        11031008807236247138
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7370249240070941894,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        347.0,
+        512.0,
+        377.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1413185422318302407,
+      "label": "Saturation",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13701431643431369212
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16184355550132007624,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        18337968012323893830
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11232613520956043979,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14713557674379392040
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4948741315653899980,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4027823113840159541
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5685202336433398475,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8785375093633991973
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 286565032666962637,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13423291809225595562
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9464954181078661329,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        741.9375,
+        468.0,
+        754.6875,
+        484.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4559954213514146001,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    },
+    {
+      "bounds": null,
+      "children": [
+        6384629128842084619
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6248153021767498451,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4162291690794295513,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11880003159143255770,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        114.0,
+        118.0,
+        787.03125,
+        583.0
+      ],
+      "children": [
+        11952388832468367119,
+        16190329783861730612,
+        13503319377131027637
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3162860725908584667,
+      "label": "Float",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Dialog",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13586643762145813548
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14359146703437118170,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6248153021767498451
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2681853816193749213,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1321236818343472185
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14055999576383340253,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6430654139056728910
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5097462840521820381,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14304811182807088412
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16858723222431268062,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        669.125,
+        432.0,
+        681.84375,
+        448.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5685455765998436574,
+      "label": "Cyan",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Cyan"
+    },
+    {
+      "bounds": [
+        518.0,
+        425.0,
+        626.9375,
+        455.0
+      ],
+      "children": [
+        11925655444382877650,
+        4896993976848956408,
+        11360266271436038736
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1993467833197925091,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10232148864535247350
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 726882622884895460,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5107219418297648884
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13179709867154130659,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4200063937277687116
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1865026923629608677,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        115326125568850162,
+        12470201168124992132
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2021635580000154342,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15479329349807224172,
+        9603169846807010874
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2181229753872553189,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        705.375,
+        505.0,
+        727.900634765625,
+        520.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13835723340543668456,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "100"
+    },
+    {
+      "bounds": null,
+      "children": [
+        13137723158311294215
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9941077525457017066,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17471167858600002056
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7297112935001909995,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        286565032666962637
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17785432354850043634,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        347.0,
+        735.9375,
+        377.0
+      ],
+      "children": [
+        16381670558243090190
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 115326125568850162,
+      "label": "Green-red",
+      "labelledBy": [
+        7850283422915091817
+      ],
+      "numericValue": -161.0396270751953,
+      "role": "SpinButton",
+      "value": "-161"
+    },
+    {
+      "bounds": null,
+      "children": [
+        12543810741715648656
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5107219418297648884,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        442240793484643962
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18361337720788732659,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        666.9375,
+        533.0,
+        735.9375,
+        563.0
+      ],
+      "children": [
+        15183598633074559469,
+        16762664626379818793,
+        15782543207090499474
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8542546130187294964,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5685455765998436574
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13894466293986856697,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13555012808076443529
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4133361545975711994,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        666.9375,
+        347.0,
+        735.9375,
+        377.0
+      ],
+      "children": [
+        8509316584939967650,
+        6838354186376057714,
+        707367725870717631
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18079294191993143037,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        536.9375,
+        383.0,
+        577.5,
+        413.0
+      ],
+      "children": [
+        2694369911060263022
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12782455674506112766,
+      "label": "Brightness",
+      "labelledBy": [
+        8450760784485238385
+      ],
+      "numericValue": 250.0,
+      "role": "SpinButton",
+      "value": "250"
+    },
+    {
+      "bounds": [
+        666.9375,
+        425.0,
+        735.9375,
+        455.0
+      ],
+      "children": [
+        13894466293986856697,
+        4376798825875306621,
+        3724386382352502143
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 975175059424005886,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        497.0,
+        626.9375,
+        527.0
+      ],
+      "children": [
+        13957670128958936464,
+        16318956618493213601,
+        18186361322540501328
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1918873472756493569,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15648962829638598102
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4315360970172503302,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        533.0,
+        581.15625,
+        563.0
+      ],
+      "children": [
+        9892901951259093128
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": true,
+      "hidden": false,
+      "id": 12219946935932392198,
+      "label": "Hex color",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "00FF00"
+    },
+    {
+      "bounds": null,
+      "children": [
+        12132062632860606738
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13137723158311294215,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12880230854304516362,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3458892803997516468,
+        10103097186483916872
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6384629128842084619,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8738870400571281485
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16491096708835983115,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5217618071617984090
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12502945233217093900,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11880003159143255770,
+        11401374212781353589
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2045093031868253454,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17314683602352243317
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11952388832468367119,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        347.0,
+        725.9375,
+        362.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16381670558243090190,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "-161"
+    },
+    {
+      "bounds": null,
+      "children": [
+        1207320143665244504,
+        12502945233217093900
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18326258997558962961,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1322641380606988126
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17357749676397755666,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        18079294191993143037
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12132062632860606738,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        425.0,
+        512.0,
+        455.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9059505621305311508,
+      "label": "Red",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        497.0,
+        582.5625,
+        512.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5699968597661008661,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "-0.25"
+    },
+    {
+      "bounds": null,
+      "children": [
+        12413717546297510901
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14834252105169007892,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15798217565961262110
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13691870577129501975,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17559724426973056473,
+        10374815973624075717,
+        17072603615915106459
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4070828577057946392,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11497680244939092641
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6888335369280694028,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11317300353949571651,
+        5822152522443951479,
+        2277210008534792666,
+        8504261039089608708,
+        12490522631672589126,
+        7417663566153128227,
+        14359146703437118170,
+        4315360970172503302,
+        6269300451088084843,
+        13179709867154130659,
+        8901743877981362077,
+        14089934617006210126,
+        4589763249649272795,
+        14824224073637250116
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14930169696980462874,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        700.609375,
+        391.0,
+        723.135009765625,
+        406.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8098282609089013019,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "165"
+    },
+    {
+      "bounds": null,
+      "children": [
+        12219946935932392198,
+        10915546069437929407
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14304811182807088412,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        425.5,
+        727.9375,
+        455.5
+      ],
+      "children": [
+        5084011669868603562
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 7976290895851916563,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "51"
+    },
+    {
+      "bounds": null,
+      "children": [
+        16856082330947976634
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8000138424296389899,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        461.0,
+        735.9375,
+        491.0
+      ],
+      "children": [
+        9749070905433206052
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7548807224061439246,
+      "label": "Magenta",
+      "labelledBy": [
+        982625638537130286
+      ],
+      "numericValue": 0.0,
+      "role": "SpinButton",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        1513852246167519871
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8373536997349573397,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5609319360860759080
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7417663566153128227,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        461.0,
+        703.375,
+        476.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9749070905433206052,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        1918873472756493569
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8785375093633991973,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16663465689439002489
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10135453743331176232,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        543.3125,
+        425.5,
+        620.5625,
+        455.5
+      ],
+      "children": [
+        17160863967569975928
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 11797346725308769577,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "0.00000001"
+    },
+    {
+      "bounds": null,
+      "children": [
+        13468948487000390675
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17162108979168006442,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8458751725966427762
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17299506050656933672,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7040887473647122067,
+        13691870577129501975
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13346421271649152809,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10522965471247858799,
+        17596870206417680379
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14078928977978862377,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4271190337781595637,
+        6922044590404647408
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10441281192973237032,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        670.59375,
+        390.0,
+        681.84375,
+        406.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15871819067987540266,
+      "label": "Blue-yellow",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Blue-yellow"
+    },
+    {
+      "bounds": [
+        666.9375,
+        468.0,
+        681.84375,
+        484.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 982625638537130286,
+      "label": "Magenta",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Magenta"
+    },
+    {
+      "bounds": null,
+      "children": [
+        8872325077608157652
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16762664626379818793,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1276077085633765256
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16190329783861730612,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        189.0,
+        434.0,
+        489.0
+      ],
+      "children": [
+        14114592603919212619,
+        7720766112713903987,
+        14289258547836404886
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 109756499780220213,
+      "label": "Saturation and brightness",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": "Saturation 110 %, Brightness 250 %"
+    },
+    {
+      "bounds": null,
+      "children": [
+        4948741315653899980
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11444147138689607990,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        12782455674506112766,
+        9464954181078661329
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4027823113840159541,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        383.0,
+        512.0,
+        413.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2895373008862681400,
+      "label": "Brightness",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16858723222431268062
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8024063215530182965,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14834252105169007892
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10087255564285798201,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6081510125097332342
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10610977974437834043,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6888335369280694028
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17203449866583297847,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        720.40625,
+        469.0,
+        727.931884765625,
+        484.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2668623682486167862,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0"
+    },
+    {
+      "bounds": [
+        642.9375,
+        225.0,
+        767.03125,
+        255.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3331801193594601780,
+      "label": "Cancel",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": [
+        666.9375,
+        461.0,
+        735.9375,
+        491.0
+      ],
+      "children": [
+        2297763271605087613,
+        8735465087938252425,
+        4162291690794295513
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14871850867055892288,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        583.5,
+        390.0,
+        596.25,
+        406.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12015592514054810433,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    },
+    {
+      "bounds": null,
+      "children": [
+        2237152852754167850
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17305551216183763779,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        583.5,
+        318.0,
+        589.4375,
+        334.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6189142581266371396,
+      "label": "°",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "°"
+    },
+    {
+      "bounds": null,
+      "children": [
+        4520495368236061040
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12490522631672589126,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        812700188291763773
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16088253488349451078,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2507095115438033936
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6444895811049568583,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3162860725908584667
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17835520223038328649,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        700.609375,
+        319.0,
+        723.135009765625,
+        334.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 740377027908247367,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "195"
+    },
+    {
+      "bounds": null,
+      "children": [
+        4729765192192352677
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4200063937277687116,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        425.0,
+        710.90625,
+        440.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17524997115958468428,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "51"
+    },
+    {
+      "bounds": [
+        494.0,
+        461.0,
+        512.0,
+        491.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6430654139056728910,
+      "label": "Green",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18186361322540501328,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17748898446460875320
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9696932302060137812,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        536.9375,
+        311.0,
+        577.5,
+        341.0
+      ],
+      "children": [
+        4694942816277491230
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1207320143665244504,
+      "label": "Hue",
+      "labelledBy": [
+        9559172068625484992
+      ],
+      "numericValue": 114.54545593261719,
+      "role": "SpinButton",
+      "value": "115"
+    },
+    {
+      "bounds": [
+        494.0,
+        311.0,
+        512.0,
+        341.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1305889524524374361,
+      "label": "Hue",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13980783941514714642
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 565300455101572440,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        158.0,
+        506.0,
+        261.125,
+        522.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6611457892541321566,
+      "label": "Only Web Colors",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Only Web Colors"
+    },
+    {
+      "bounds": null,
+      "children": [
+        17305551216183763779,
+        6444895811049568583,
+        5219127622596284781,
+        3062787453134085681,
+        8439856849943491196,
+        10087255564285798201,
+        17203449866583297847,
+        6524071327331510846,
+        1080472171901093735,
+        8373536997349573397
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1322641380606988126,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7548807224061439246,
+        7370249240070941894
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15019224812983181150,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8764164045013657953,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Status",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10441281192973237032
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10567462778648562020,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1413185422318302407
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9485288089718578534,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        189.0,
+        767.03125,
+        563.0
+      ],
+      "children": [
+        3389748932912857113
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8576343308246138215,
+      "label": "Float",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        499.0,
+        152.0,
+        529.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16633039033516770664,
+      "label": "Only Web Colors",
+      "labelledBy": [
+        6611457892541321566
+      ],
+      "numericValue": null,
+      "role": "CheckBox",
+      "value": null
+    },
+    {
+      "bounds": [
+        671.21875,
+        354.0,
+        681.84375,
+        370.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7850283422915091817,
+      "label": "Green-red",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Green-red"
+    },
+    {
+      "bounds": null,
+      "children": [
+        4133361545975711994
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1080472171901093735,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7092899903345153030
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6269300451088084843,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        425.0,
+        735.9375,
+        455.0
+      ],
+      "children": [
+        17524997115958468428
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15479329349807224172,
+      "label": "Cyan",
+      "labelledBy": [
+        5685455765998436574
+      ],
+      "numericValue": 50.54648971557617,
+      "role": "SpinButton",
+      "value": "51"
+    },
+    {
+      "bounds": null,
+      "children": [
+        3478866750830757365
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5219127622596284781,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        4450232573122604546
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4520495368236061040,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2021635580000154342
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6838354186376057714,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        189.0,
+        767.03125,
+        563.0
+      ],
+      "children": [
+        9696932302060137812
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5828811200948688755,
+      "label": "Field shows",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioGroup",
+      "value": null
+    },
+    {
+      "bounds": [
+        134.0,
+        189.0,
+        434.0,
+        489.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7720766112713903987,
+      "label": "Saturation and brightness Y",
+      "labelledBy": [],
+      "numericValue": 250.0,
+      "role": "Slider",
+      "value": "250"
+    },
+    {
+      "bounds": null,
+      "children": [
+        5097462840521820381
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11891198912542328691,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13126027233763963563,
+        10860558296019101639
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13503090968316317046,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17162108979168006442
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5822152522443951479,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        497.0,
+        735.9375,
+        527.0
+      ],
+      "children": [
+        3088373079610922167
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 567912783407157618,
+      "label": "Yellow",
+      "labelledBy": [
+        3119247485991255712
+      ],
+      "numericValue": 100.0,
+      "role": "SpinButton",
+      "value": "100"
+    },
+    {
+      "bounds": null,
+      "children": [
+        13454163374503730634
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16663465689439002489,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1993467833197925091
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2034909097003485049,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1691232956201331319
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16455478029965066615,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        6804376178574822461
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10837219819207220605,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        982625638537130286
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2297763271605087613,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        347.0,
+        567.5,
+        362.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 14861442365390466943,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "110"
+    },
+    {
+      "bounds": [
+        546.9375,
+        355.0,
+        569.463134765625,
+        370.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10445353048027487615,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "110"
+    },
+    {
+      "bounds": [
+        430.0,
+        185.0,
+        438.0,
+        193.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 8008821813312479105,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Unknown",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        242.0,
+        562.0,
+        278.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10564256807948008834,
+      "label": "Restore current color",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17360924916081724419
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3231913943425176959,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3724386382352502143,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        544.9375,
+        461.0,
+        567.5,
+        476.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16281503913762476422,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "2.5"
+    },
+    {
+      "bounds": null,
+      "children": [
+        2394246849371920833
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1276077085633765256,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        461.0,
+        626.9375,
+        491.0
+      ],
+      "children": [
+        17299506050656933672,
+        17376567494409485756,
+        6864382066271172033
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9303529320103607177,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        687.84375,
+        383.0,
+        735.9375,
+        413.0
+      ],
+      "children": [
+        12659316065247664088
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15599741752668162441,
+      "label": "Blue-yellow",
+      "labelledBy": [
+        15871819067987540266
+      ],
+      "numericValue": 165.45201110839844,
+      "role": "SpinButton",
+      "value": "165"
+    },
+    {
+      "bounds": null,
+      "children": [
+        2151795647567675274
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13555012808076443529,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        18326258997558962961
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12592191075755097996,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        383.0,
+        577.5,
+        413.0
+      ],
+      "children": [
+        12755284026532703186,
+        5685202336433398475,
+        13085423242444334026
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11353156288469695373,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        311.0,
+        718.40625,
+        326.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1193275187379435406,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "195"
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11180240645603684750,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        448.0,
+        499.0,
+        478.0,
+        529.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4420747906258090384,
+      "label": "Sample color from the screen",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15717847291465854450
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13957670128958936464,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5184585461522989129,
+        15142114687889693198
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2151795647567675274,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15782543207090499474,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        533.0,
+        703.375,
+        548.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 9972619971278240150,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        3238126969597877360
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8901743877981362077,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7157427009154507827
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12088829537918977439,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14078928977978862377
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16318956618493213601,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17717534622495252412
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 18356943641707106210,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        347.0,
+        577.5,
+        377.0
+      ],
+      "children": [
+        6827601370674603113,
+        5138045049691325062,
+        17569951854062859770
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11077141054493796260,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        666.9375,
+        311.0,
+        735.9375,
+        341.0
+      ],
+      "children": [
+        5596605347980019877,
+        10567462778648562020,
+        11180240645603684750
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4729765192192352677,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        519.3125,
+        354.0,
+        530.9375,
+        370.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8708179986628571049,
+      "label": "Saturation",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Saturation"
+    },
+    {
+      "bounds": [
+        741.9375,
+        432.0,
+        754.6875,
+        448.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10429287969357225900,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    },
+    {
+      "bounds": null,
+      "children": [
+        15871819067987540266
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2231588801606459312,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        347.0,
+        660.9375,
+        377.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16038155189759379378,
+      "label": "Green-red",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        9303529320103607177
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15065151950074949562,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14871850867055892288,
+        4559954213514146001
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16856082330947976634,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17717534622495252412,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13275615946363460248,
+        1703590443705988719
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10662856346845385149,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        13346421271649152809
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17376567494409485756,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        737.03125,
+        138.0,
+        767.03125,
+        172.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8207488951999708607,
+      "label": "Close",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3722691978064876617
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10915546069437929407,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8576343308246138215
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2394246849371920833,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6864382066271172033,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        383.0,
+        660.9375,
+        413.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8997125724368562625,
+      "label": "Blue-yellow",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        281.0,
+        562.0,
+        295.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10374815973624075717,
+      "label": "current",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "current"
+    },
+    {
+      "bounds": null,
+      "children": [
+        17047860096414721166
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10860558296019101639,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        189.0,
+        767.03125,
+        219.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4532335516131588552,
+      "label": "OK",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Button",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        11077141054493796260,
+        5120156572993385479
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13454163374503730634,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13085423242444334026,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        17556388206816239224
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16802758854081328074,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        113.484375,
+        117.5,
+        786.515625,
+        582.5
+      ],
+      "children": [
+        17835520223038328649
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1396221892476084685,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        497.0,
+        512.0,
+        527.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4199767311686983629,
+      "label": "Blue",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        9485288089718578534
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 1888457155237206992,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        8450760784485238385
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12755284026532703186,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16281714074500173893
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11925655444382877650,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        5224120323693566130,
+        16802758854081328074
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 8872325077608157652,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14500441934987636370
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15648962829638598102,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        3119247485991255712
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 5306903602014362071,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        383.0,
+        718.40625,
+        398.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12659316065247664088,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "165"
+    },
+    {
+      "bounds": [
+        494.0,
+        189.0,
+        562.0,
+        203.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17559724426973056473,
+      "label": "new",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "new"
+    },
+    {
+      "bounds": null,
+      "children": [
+        14662899842973940904
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 2277210008534792666,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        16184355550132007624
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7128764089274037723,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        494.0,
+        540.0,
+        512.0,
+        556.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4589763249649272795,
+      "label": "#",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "#"
+    },
+    {
+      "bounds": null,
+      "children": [
+        16491096708835983115
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 7894155359067279325,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        14055999576383340253
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 16198476739677360606,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        18356943641707106210,
+        7297112935001909995,
+        1396221892476084685,
+        8764164045013657953
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13826925289788388,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Window",
+      "value": null
+    },
+    {
+      "bounds": [
+        642.9375,
+        311.0,
+        660.9375,
+        341.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 11571093366296942054,
+      "label": "Lightness",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "RadioButton",
+      "value": null
+    },
+    {
+      "bounds": [
+        518.0,
+        311.0,
+        577.5,
+        341.0
+      ],
+      "children": [
+        16868240676868789255,
+        12592191075755097996,
+        12880230854304516362
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15876498250415889899,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Group",
+      "value": null
+    },
+    {
+      "bounds": [
+        720.40625,
+        541.0,
+        727.931884765625,
+        556.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 557302429665329643,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextRun",
+      "value": "0"
+    },
+    {
+      "bounds": null,
+      "children": [
+        9913066119750241373
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15183598633074559469,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        695.84375,
+        383.5,
+        727.9375,
+        413.5
+      ],
+      "children": [
+        8098282609089013019
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 7903525049561109487,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "165"
+    },
+    {
+      "bounds": null,
+      "children": [
+        6443088596760624835
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 6922044590404647408,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        519.15625,
+        504.0,
+        530.9375,
+        520.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15717847291465854450,
+      "label": "Blue",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "Blue"
+    },
+    {
+      "bounds": [
+        544.9375,
+        497.5,
+        618.9375,
+        527.5
+      ],
+      "children": [
+        16673995585686458527
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": true,
+      "id": 1824925948619319796,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "TextInput",
+      "value": "-0.25"
+    },
+    {
+      "bounds": [
+        687.84375,
+        311.0,
+        735.9375,
+        341.0
+      ],
+      "children": [
+        1193275187379435406
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4271190337781595637,
+      "label": "Lightness",
+      "labelledBy": [
+        796694241989258291
+      ],
+      "numericValue": 194.64715576171875,
+      "role": "SpinButton",
+      "value": "195"
+    },
+    {
+      "bounds": null,
+      "children": [
+        2311665248484980403
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 10232148864535247350,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10837219819207220605
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3478866750830757365,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        10662856346845385149
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 4896993976848956408,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        7578221495280596556
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 12413717546297510901,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17569951854062859770,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        1824925948619319796
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 17596870206417680379,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        2681853816193749213,
+        5828811200948688755
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 13701431643431369212,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": null,
+      "children": [
+        15876498250415889899,
+        6189142581266371396
+      ],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 3642570736263017981,
+      "label": null,
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "GenericContainer",
+      "value": null
+    },
+    {
+      "bounds": [
+        741.9375,
+        540.0,
+        754.6875,
+        556.0
+      ],
+      "children": [],
+      "describedBy": [],
+      "disabled": false,
+      "focused": false,
+      "hidden": false,
+      "id": 15985303166729056760,
+      "label": "%",
+      "labelledBy": [],
+      "numericValue": null,
+      "role": "Label",
+      "value": "%"
+    }
+  ],
+  "openingRgba": [
+    9.99999993922529e-9,
+    2.5,
+    -0.25,
+    0.3700000047683716
+  ],
+  "pixelsPerPoint": 1.0,
+  "room": [
+    900,
+    700
+  ],
+  "schema": "hdr3929-unfiltered-accesskit-projection-v1",
+  "textSize": "Small",
+  "theme": "craft.studio"
+}
