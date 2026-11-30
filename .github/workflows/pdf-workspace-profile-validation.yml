@@ -1,0 +1,61 @@
+name: Full native workspace PDF profile comparison
+
+on:
+  push:
+    branches: [codex/full-validation-pdf-profile-workspace]
+
+permissions:
+  contents: read
+
+jobs:
+  workspace:
+    if: github.repository == 'yoriswind/craft-libs'
+    strategy:
+      fail-fast: false
+      matrix:
+        arm: [baseline, opt-level-1]
+    name: Workspace ${{ matrix.arm }}
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@a767bf90659fff712ee5a4f3edfef707ff073e32
+    with:
+      os: '["ubuntu-24.04"]'
+      toolchain: "1.100.1"
+      tools: ""
+      packages: mesa-vulkan-drivers libvulkan1
+      craft-fonts-ref: b076417b5880bd4154bd22f00695b1d28c6bea83
+      linux-env: WGPU_BACKEND=vulkan
+      env: |
+        CRAFT_PRINT_REQUIRE_QUEUE=0
+        CRAFT_HOSTILE_DIVISOR=1
+        PROPTEST_RNG_SEED=424242
+      timeout-minutes: 120
+      gate-timeout-minutes: 105
+      setup-command: |
+        set -euo pipefail
+        source=d20d453e936f5f68c4ef28381d873a6a468d6609
+        repo="$RUNNER_TEMP/craft-libs-full-source"
+        git fetch --no-tags --depth=1 https://github.com/storytold/craft-libs.git "$source"
+        git worktree add --detach "$repo" "$source"
+        cd "$repo"
+        GITHUB_WORKSPACE="$repo" bash scripts/ci-test-inputs.sh
+      command: |
+        python .github/scripts/compare-pdf-workspace-profiles.py run ${{ matrix.arm }} \
+          "$RUNNER_TEMP/craft-libs-full-source" "$RUNNER_TEMP/craft-libs-full-target" "$GITHUB_WORKSPACE/pilot-evidence"
+      artifact-name: craft-libs-pdf-workspace-${{ matrix.arm }}
+      artifact-path: pilot-evidence/
+
+  compare:
+    needs: workspace
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333
+        with:
+          pattern: craft-libs-pdf-workspace-*-ubuntu-24.04
+          path: pilot-results
+      - name: Compare test outcomes and linked examples
+        run: |
+          set -euo pipefail
+          python .github/scripts/compare-pdf-workspace-profiles.py compare pilot-results | tee -a "$GITHUB_STEP_SUMMARY"
