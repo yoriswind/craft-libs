@@ -1,0 +1,39 @@
+name: PDF crypt profile pilot
+
+on:
+  push:
+    branches: [codex/full-validation-pdf-profile-hosted]
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    if: github.repository == 'yoriswind/craft-libs'
+    uses: storytold/craft-common-actions/.github/workflows/gate.yml@a767bf90659fff712ee5a4f3edfef707ff073e32
+    with:
+      os: '["ubuntu-latest"]'
+      tools: ""
+      packages: mesa-vulkan-drivers libvulkan1
+      craft-fonts-ref: b076417b5880bd4154bd22f00695b1d28c6bea83
+      linux-env: WGPU_BACKEND=vulkan
+      env: CRAFT_PRINT_REQUIRE_QUEUE=0
+      cache-name: craft-libs-pdf-crypt-profile-pilot
+      timeout-minutes: 75
+      gate-timeout-minutes: 65
+      artifact-name: pdf-crypt-profile-evidence
+      artifact-path: |
+        pilot-evidence/comparison.json
+        pilot-evidence/fetch.log
+        pilot-evidence/*/result.json
+        pilot-evidence/*/*.log
+      command: |
+        source=d20d453e936f5f68c4ef28381d873a6a468d6609
+        repo="$RUNNER_TEMP/craft-libs-pdf-crypt-source"
+        git fetch --no-tags --depth=1 https://github.com/storytold/craft-libs.git "$source"
+        git worktree add --detach "$repo" "$source"
+        rustc -vV
+        cargo --version
+        python .github/scripts/compare-pdf-crypt-profiles.py \
+          --repo "$repo" --output "$GITHUB_WORKSPACE/pilot-evidence" \
+          --target-root "$RUNNER_TEMP/craft-libs-pdf-crypt-targets"
