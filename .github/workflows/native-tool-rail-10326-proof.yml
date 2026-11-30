@@ -1,0 +1,37 @@
+name: Native tool rail drag witness
+
+on:
+  push:
+    branches: [codex/validate-native-tool-rail-10326]
+
+permissions:
+  contents: read
+
+jobs:
+  docking-witness:
+    if: github.repository == 'yoriswind/craft-libs'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      CARGO_PROFILE_TEST_DEBUG: "0"
+      CARGO_TERM_COLOR: never
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          ref: 09dd8b86d074bee46306245d403286d2328996f0
+          persist-credentials: false
+      - name: Test the native rail drag and embedded controls
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD^{tree})" = e30c5c37aee8ab1407ceb94e6c11d6177298b073
+          rustup toolchain install 1.100.0 --profile minimal --no-self-update
+          rustc +1.100.0 -vV
+          log="$RUNNER_TEMP/native-rail.log"
+          if cargo +1.100.0 test --locked -j 2 -p craft-ui-patterns --test it -- docking::group_view:: --test-threads=1 2>&1 | tee "$log"; then
+            status=0
+          else
+            status=$?
+          fi
+          grep -F 'a_native_tool_rail_previews_and_moves_by_the_same_pointer_travel' "$log"
+          grep -F 'a_floating_tool_rails_grip_moves_its_window' "$log"
+          exit "$status"
