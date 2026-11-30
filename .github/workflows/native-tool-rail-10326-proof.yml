@@ -18,16 +18,16 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
         with:
-          ref: 09dd8b86d074bee46306245d403286d2328996f0
+          ref: c03f90a259d515b73704d68b87a052ae777c70f3
           persist-credentials: false
       - name: Test the native rail drag and embedded controls
         run: |
           set -euo pipefail
-          test "$(git rev-parse HEAD^{tree})" = e30c5c37aee8ab1407ceb94e6c11d6177298b073
+          test "$(git rev-parse HEAD^{tree})" = 92c0a564a54b92e416bfa7f981b953f7aa2914b3
           rustup toolchain install 1.100.0 --profile minimal --no-self-update
           rustc +1.100.0 -vV
           log="$RUNNER_TEMP/native-rail.log"
-          if cargo +1.100.0 test --locked -j 2 -p craft-ui-patterns --test it -- docking::group_view:: --test-threads=1 2>&1 | tee "$log"; then
+          if cargo +1.100.0 test --locked -j 2 -p craft-ui-patterns --test it -- docking:: --test-threads=1 2>&1 | tee "$log"; then
             status=0
           else
             status=$?
