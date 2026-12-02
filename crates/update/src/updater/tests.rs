@@ -125,6 +125,44 @@ fn counted_restart() -> (Arc<std::sync::atomic::AtomicUsize>, Restart) {
     (starts, restart)
 }
 
+#[trial]
+fn a_handoff_hold_blocks_prompt_work_and_the_exit_path_until_released() {
+    let mut u = updater(Ok(None));
+    u.prompt = Some(Offer::new(newer(), true));
+    let hold = u.try_hold_installation().unwrap();
+    assert!(u.try_hold_installation().is_none());
+    assert_eq!(u.run_with_save(&mut DialogHost::new(), false, true), Action::None);
+    assert!(u.request_install(true));
+    assert!(u.install.is_none());
+    assert_eq!(u.status_message().as_deref(), Some(INSTALL_HELD));
+    assert!(!u.take_save_request());
+    u.restart_to_update();
+    assert!(!u.close_wanted);
+    u.start_pending_update();
+    assert!(!*u.exiting.lock().unwrap(), "the exit path is also deferred while the hold is live");
+
+    drop(hold);
+    assert_ne!(u.status_message().as_deref(), Some(INSTALL_HELD));
+    assert_eq!(u.run_with_save(&mut DialogHost::new(), false, true), Action::None);
+    assert!(u.request_install(false));
+    assert!(u.take_save_request(), "ordinary Save and Update works after release");
+    assert!(u.try_hold_installation().is_none(), "a requested save belongs to the ordinary updater");
+}
+
+#[trial]
+fn an_install_in_progress_or_waiting_for_exit_refuses_a_handoff_hold() {
+    let mut u = updater(Ok(None));
+    let (starts, restart) = counted_restart();
+    let (tx, rx) = channel();
+    u.install = Some((rx, newer()));
+    assert!(u.try_hold_installation().is_none());
+    assert!(tx.send(Ok(restart)).is_ok());
+    u.tick(&egui::Context::default());
+    assert!(u.try_hold_installation().is_none());
+    drop(u);
+    assert_eq!(starts.load(std::sync::atomic::Ordering::SeqCst), 1);
+}
+
 /// An app that exits without [`Action::Close`] still starts the waiting helper, once, when
 /// the updater is dropped.
 #[trial]

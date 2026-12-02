@@ -85,6 +85,8 @@ mod relaunch;
 mod replace;
 #[cfg(windows)]
 pub(crate) mod stage;
+#[cfg(windows)]
+pub(crate) mod stage_launch;
 
 #[cfg(target_os = "linux")]
 use detect::{FlatpakLevel, flatpak_level};
@@ -107,6 +109,8 @@ use replace::{after_install, keep_download, mark_installed};
 pub use detect::{DEV_VAR, PRETEND_VAR, current, current_version, is_self_updating, just_updated_to, release_installs};
 #[cfg(windows)]
 pub use stage::{StagedWindowsPortable, stage_windows_portable};
+#[cfg(windows)]
+pub use stage_launch::StagedWindowsChild;
 
 /// The publisher of a Windows file with a valid Authenticode signature.
 #[cfg(windows)]

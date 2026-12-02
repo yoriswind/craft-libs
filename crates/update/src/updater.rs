@@ -14,7 +14,7 @@
 use std::path::PathBuf;
 use std::sync::atomic::{AtomicU8, Ordering};
 use std::sync::mpsc::{Receiver, SendError, Sender, TryRecvError, channel};
-use std::sync::{Arc, Mutex, PoisonError};
+use std::sync::{Arc, Mutex, PoisonError, Weak};
 
 use craft_ui::dialog::{DialogHost, StartupStage, dialog_id};
 use craft_ui::runtime::frame::request_repaint_after;
@@ -142,6 +142,8 @@ fn can_install_itself(app: &'static App, release: &Release) -> bool {
 
 /// The seconds between passes while a check or an installation runs; the poll is what picks up a finished worker.
 const POLL_SECONDS: f64 = 0.1;
+
+const INSTALL_HELD: &str = "Wait for the other application version to finish before installing this update.";
 
 /// The line under the prompt's text: the installer's own words, or one of the updater's, translated each pass.
 #[derive(Debug)]
@@ -306,12 +308,22 @@ pub struct Updater {
     /// called. An install worker sends its outcome while holding it, and starts a finished
     /// installation's helper itself once it is set.
     exiting: Arc<Mutex<bool>>,
+    /// A side-by-side editor owns the right to defer the ordinary installer.
+    install_hold: Weak<()>,
     /// The version-choice file to read in place of [`Pins::default_path`] (tests).
     pins_path: Option<PathBuf>,
     /// The launcher's choice for this app when it is not stable, as of the last check or offer.
     managed: Option<Choice>,
     /// Puts the prompt and its messages in the interface language ([`crate::translate`]).
     translate: Translate,
+}
+
+/// Keeps the ordinary installer idle while work belongs to a side-by-side editor.
+/// The app retains this while the decision is live or uncertain, including during shutdown.
+/// On a later launch the app must recover its durable ownership before allowing installation.
+#[must_use = "keep the installer hold until the other editor has finished"]
+pub struct InstallHold {
+    _lease: Arc<()>,
 }
 
 impl Updater {
@@ -346,6 +358,7 @@ impl Updater {
             paths: None,
             failed_reason: None,
             exiting: Arc::new(Mutex::new(false)),
+            install_hold: Weak::new(),
             pins_path: None,
             managed: None,
             translate: english,
@@ -540,7 +553,9 @@ impl Updater {
     /// [`Self::take_close`]) that may close returns [`Action::Close`]. Restart to Update calls it
     /// after the user canceled an earlier close. No close is asked for while no update is ready.
     pub fn restart_to_update(&mut self) {
-        self.close_wanted = true;
+        if !self.installation_held() {
+            self.close_wanted = true;
+        }
     }
 
     /// Offers a release the app found itself: the startup prompt opens at a later [`Self::tick`],
@@ -637,7 +652,35 @@ impl Updater {
     /// updater's own notes ("Save or close your open work first"). `None` when there is none or
     /// no prompt is open.
     pub fn status_message(&self) -> Option<String> {
-        self.prompt.as_ref().and_then(|offer| offer.text(self.translate))
+        self.prompt.as_ref().and_then(|offer| self.prompt_message(offer))
+    }
+
+    fn prompt_message(&self, offer: &Offer) -> Option<String> {
+        if self.installation_held() { Some((self.translate)(INSTALL_HELD, &[])) } else { offer.text(self.translate) }
+    }
+
+    /// Acquires the installer hold before admitting a side-by-side editor.
+    /// An existing hold, a pending Save and Update, an install worker, a prepared restart or an
+    /// exit already in progress prevents admission. Dropping the hold allows ordinary updates
+    /// again. The hold does not cancel or undo an install that has already started.
+    pub fn try_hold_installation(&mut self) -> Option<InstallHold> {
+        if self.installation_held()
+            || self.install.is_some()
+            || self.restart.is_some()
+            || self.installed
+            || self.close_wanted
+            || self.prompt.as_ref().is_some_and(|offer| offer.saving || offer.save_wanted)
+            || *self.exiting.lock().ok()?
+        {
+            return None;
+        }
+        let lease = Arc::new(());
+        self.install_hold = Arc::downgrade(&lease);
+        Some(InstallHold { _lease: lease })
+    }
+
+    fn installation_held(&self) -> bool {
+        self.install_hold.strong_count() != 0
     }
 
     /// Whether the startup prompt is showing.
@@ -910,12 +953,13 @@ impl Updater {
     /// prompt (a host that shows the progress in its own dialog calls this instead of
     /// [`run`](Self::run)). True once per finished install and once per
     /// [`restart_to_update`](Self::restart_to_update), and only with `can_start` true: while the
-    /// app holds unsaved work the close waits and is asked again. The close is only asked for:
+    /// app holds unsaved work the close waits and is asked again. An active [`InstallHold`] also
+    /// defers the close. The close is only asked for:
     /// the helper, which waits just a minute for the app to exit, starts at the exit itself
     /// ([`start_pending_update`](Self::start_pending_update)), so a close the user cancels leaves
     /// the update ready.
     pub fn take_close(&mut self, can_start: bool) -> bool {
-        let close = can_start && self.restart.is_some() && std::mem::take(&mut self.close_wanted);
+        let close = can_start && !self.installation_held() && self.restart.is_some() && std::mem::take(&mut self.close_wanted);
         if close {
             self.stop_saving();
         }
@@ -940,6 +984,9 @@ impl Updater {
     /// asks the app to close) once `can_start` is true, and [`Self::save_stopped`] reports a save
     /// that did not get there.
     pub fn run_with_save(&mut self, dialogs: &mut DialogHost, can_start: bool, can_save: bool) -> Action {
+        let held = self.installation_held();
+        let can_start = can_start && !held;
+        let can_save = can_save && !held;
         // A save the user asked for ended with nothing unsaved: go on as the click would have.
         // For a ready update that sets `close_wanted`, so the close below happens in this pass.
         if self.prompt.as_ref().is_some_and(|offer| offer.saving) {
@@ -996,7 +1043,7 @@ impl Updater {
     /// Enqueues the prompt when it is not on the host, else shows it the install's progress.
     fn sync(&mut self, dialogs: &mut DialogHost) {
         let Some(offer) = &self.prompt else { return };
-        let (installing, message) = (self.install.is_some(), offer.text(self.translate));
+        let (installing, message) = (self.install.is_some(), self.prompt_message(offer));
         if offer.shown {
             if let Some(dialog) = dialogs.get_mut_by_id::<UpdatePromptDialog>(prompt_id()) {
                 offer.feed(dialog, installing, message);
@@ -1024,8 +1071,12 @@ impl Updater {
     /// longer reports through [`Updater::tick`]; an app that ends the process in `on_exit` loses
     /// an installation still in progress, since its worker thread ends with the process. A
     /// helper that cannot start, or an installation that failed and was not reported yet, is
-    /// recorded, and the next start reports it ([`Status::InstallFailed`]).
+    /// recorded, and the next start reports it ([`Status::InstallFailed`]). A live [`InstallHold`]
+    /// defers the entire exit path, including the implicit call when the updater is dropped.
     pub fn start_pending_update(&mut self) {
+        if self.installation_held() {
+            return;
+        }
         // Held while the channel is read: a worker sent its outcome before, and it is read here,
         // or it sends after and starts its helper (or records its failure) itself.
         let exiting = Arc::clone(&self.exiting);
@@ -1095,7 +1146,8 @@ impl Updater {
     /// the prompt is still open (a closed one is made again to hold the progress). Returns false
     /// when it knows of no release (or the launcher manages the version), and then nothing
     /// happens. With `can_start` false (the app holds unsaved work) nothing starts and
-    /// [`status_message`](Self::status_message) asks the user to save first. Progress and failures
+    /// [`status_message`](Self::status_message) asks the user to save first. An active
+    /// [`InstallHold`] also defers installation, including any Save and Update request. Progress and failures
     /// show through [`is_installing`](Self::is_installing) and `status_message`, and a finished
     /// install ends in [`Action::Close`] from [`run`](Self::run).
     pub fn request_install(&mut self, can_start: bool) -> bool {
@@ -1107,6 +1159,9 @@ impl Updater {
         }
         if self.prompt.is_none() {
             return false;
+        }
+        if self.installation_held() {
+            return true;
         }
         if can_start {
             self.start_install();

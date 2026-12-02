@@ -12,7 +12,7 @@ use crate::detect::windows::executable_version;
 use crate::http::sha256_file;
 use crate::{App, Asset, Http, JobPhase, Os, PackageKind, Platform, Release, Stop, Version, install, is_newer, parse_version, pick_asset, portable};
 
-const MAX_ARCHIVE_BYTES: u64 = 4 * 1024 * 1024 * 1024;
+pub(super) const MAX_ARCHIVE_BYTES: u64 = 4 * 1024 * 1024 * 1024;
 
 /// A checked portable release in an isolated temporary directory. The directory lives while
 /// this value is held. Its paths must be revalidated if the caller moves or persists them.
@@ -116,7 +116,7 @@ pub fn stage_windows_portable(
     Ok(StagedWindowsPortable { staging, archive, archive_bytes: asset.size, executable, version: version.clone(), package_sha256, executable_sha256 })
 }
 
-fn open_pinned_file(path: &Path) -> Result<File, String> {
+pub(super) fn open_pinned_file(path: &Path) -> Result<File, String> {
     let file = OpenOptions::new()
         .read(true)
         .share_mode(co::FILE_SHARE::READ.raw())
