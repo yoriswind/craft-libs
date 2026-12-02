@@ -111,7 +111,7 @@ impl StagedWindowsChild {
             return Err("the saved update executable has a different publisher".into());
         }
         verify_capability(&executable)?;
-        spawn_pinned(&executable, image, pins, LaunchDirectory::Preserved(directory), argument, stop)
+        spawn_pinned(&executable, LaunchDirectory::Preserved(directory), image, pins, argument, stop)
     }
 }
 
@@ -171,15 +171,16 @@ impl StagedWindowsPortable {
             fs::create_dir(directory.path().join(folder)).map_err(problem)?;
         }
         pins.push(directory_pin);
-        spawn_pinned(&executable, image, pins, LaunchDirectory::Temporary(directory), argument, stop)
+        spawn_pinned(&executable, LaunchDirectory::Temporary(directory), image, pins, argument, stop)
     }
 }
 
 fn spawn_pinned(
     executable: &Path,
+    // On failure, the later parameters drop first and release the file locks.
+    directory: LaunchDirectory,
     image: File,
     mut pins: Vec<File>,
-    directory: LaunchDirectory,
     argument: &OsStr,
     stop: &Stop,
 ) -> Result<StagedWindowsChild, String> {
@@ -244,6 +245,22 @@ pub(crate) mod tests {
     use super::*;
     use craft_ui::testing::trial;
     use std::cell::Cell;
+
+    #[trial]
+    fn an_unstarted_child_releases_its_pins_before_removing_the_temporary_copy() {
+        let parent = tempfile::tempdir().unwrap();
+        let directory = tempfile::tempdir_in(parent.path()).unwrap();
+        let path = directory.path().to_owned();
+        fs::create_dir(path.join("tmp")).unwrap();
+        let executable = path.join("editor.exe");
+        fs::write(&executable, b"isolated fixture").unwrap();
+        let image = open_pinned_file(&executable).unwrap();
+        let pins = vec![pin_directory(&path).unwrap()];
+
+        // The missing roaming directory fails before a process can be spawned.
+        assert!(spawn_pinned(&executable, LaunchDirectory::Temporary(directory), image, pins, OsStr::new("--unused"), &Stop::default()).is_err());
+        assert!(!path.exists(), "a failed launch left its private copy on disk");
+    }
 
     #[trial]
     fn recovery_keeps_the_private_profile_when_the_saved_image_differs() {
