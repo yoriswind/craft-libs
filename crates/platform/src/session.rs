@@ -4,6 +4,8 @@
 use serde::{Deserialize, Serialize};
 
 pub mod checkpoint;
+#[cfg(not(target_arch = "wasm32"))]
+pub mod journal;
 
 /// More documents than anyone keeps open. Settings are untrusted, so a longer list is cut here.
 // pdfcraft: crates/ui-egui/src/persist/last_session.rs:10 `MAX_FILES` (64).
