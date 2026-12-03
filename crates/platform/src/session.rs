@@ -4,6 +4,7 @@
 use serde::{Deserialize, Serialize};
 
 pub mod checkpoint;
+pub mod open_in_version;
 
 /// More documents than anyone keeps open. Settings are untrusted, so a longer list is cut here.
 // pdfcraft: crates/ui-egui/src/persist/last_session.rs:10 `MAX_FILES` (64).
