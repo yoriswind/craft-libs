@@ -108,9 +108,9 @@ fn range(r0: u16, r1: u16, c0: u16, c1: u16) -> Option<Range> {
     Some(Range::new(CellRef::new(r0, c0), CellRef::new(r1, c1)))
 }
 
-/// The rule of a Dv, or `None` when it has no ranges, when Excel would refuse it (an alert
-/// style or operator outside the spec's values), or when a formula can't be decoded.
-pub(crate) fn validation(dv: Dv, links: &Links) -> Option<DataValidation> {
+/// The rule of a Dv and its literal list text, when present. An empty range list, an invalid
+/// alert style or operator, or an undecodable formula skips the rule.
+pub(crate) fn validation(dv: Dv, links: &Links) -> Option<(DataValidation, Option<String>)> {
     // Relative references are offsets from the top left cell of all the ranges, whatever order
     // they are listed in.
     let base = CellRef::new(dv.ranges.iter().map(|r| r.first.row).min()?, dv.ranges.iter().map(|r| r.first.col).min()?);
@@ -151,18 +151,18 @@ pub(crate) fn validation(dv: Dv, links: &Links) -> Option<DataValidation> {
         Operator::Between
     };
     let text = |rgce: &[u8]| decode(rgce, &[], base, Mode::Cell, links).ok().map(|e| expr::print(&e));
+    let literal = if kind == ValidationType::List && bit(7) { literal_list(&dv.rgce1) } else { None };
     let formula1 = match kind {
         ValidationType::Any => String::new(),
         _ if dv.rgce1.is_empty() => String::new(),
-        ValidationType::List if bit(7) => match literal_list(&dv.rgce1) {
-            Some(list) => list,
+        _ => match &literal {
+            Some(items) => format!("\"{}\"", items.replace('"', "\"\"").replace('\0', ",")),
             None => text(&dv.rgce1)?,
         },
-        _ => text(&dv.rgce1)?,
     };
     let formula2 =
         if compares && matches!(operator, Operator::Between | Operator::NotBetween) && !dv.rgce2.is_empty() { Some(text(&dv.rgce2)?) } else { None };
-    Some(DataValidation {
+    let rule = DataValidation {
         ranges: dv.ranges,
         kind,
         operator,
@@ -178,12 +178,12 @@ pub(crate) fn validation(dv: Dv, links: &Links) -> Option<DataValidation> {
         error: dv.error,
         error_style,
         show_error: bit(19),
-    })
+    };
+    Some((rule, literal))
 }
 
-/// A literal list: one PtgStr holding the items separated by NUL characters, written as
-/// SpreadsheetML writes it: in quotes, the items separated by commas, each `"` doubled. `None`
-/// when the formula isn't a lone PtgStr.
+/// A literal list: one PtgStr holding the items separated by NUL characters. Keep those
+/// separators so a comma inside an item remains part of that item.
 fn literal_list(rgce: &[u8]) -> Option<String> {
     let (&ptg, rest) = rgce.split_first()?;
     let (&cch, rest) = rest.split_first()?;
@@ -204,6 +204,5 @@ fn literal_list(rgce: &[u8]) -> Option<String> {
         }
         chars.iter().map(|&b| char::from(b)).collect()
     };
-    let items: Vec<String> = s.split('\0').map(|item| item.replace('"', "\"\"")).collect();
-    Some(format!("\"{}\"", items.join(",")))
+    Some(s)
 }

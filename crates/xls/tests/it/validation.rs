@@ -10,6 +10,10 @@ use craft_xls::{CellRef, DataValidation, ErrorStyle, Operator, Range, Validation
 /// A workbook of one worksheet, "Sheet1", holding `records`, with defined names (Lbl records,
 /// each a name and its formula) in the globals.
 fn workbook(names: &[(&str, &[u8])], records: &[Vec<u8>]) -> (Workbook, Report) {
+    read_xls(&workbook_bytes(names, records)).unwrap()
+}
+
+fn workbook_bytes(names: &[(&str, &[u8])], records: &[Vec<u8>]) -> Vec<u8> {
     let lbl = |name: &str, rgce: &[u8]| {
         rec(0x0018, &cat(&[&u16s(&[0]), &[0, name.len() as u8], &u16s(&[rgce.len() as u16, 0, 0]), &[0; 4], &[0], name.as_bytes(), rgce]))
     };
@@ -17,7 +21,7 @@ fn workbook(names: &[(&str, &[u8])], records: &[Vec<u8>]) -> (Workbook, Report) 
     let globals = |pos: u32| cat(&[&bof(0x0005), &rec(0x0085, &cat(&[&pos.to_le_bytes(), &[0, 0, 6, 0], b"Sheet1"])), &lbls, &eof()]);
     let sheet = cat(&[&bof(0x0010), &records.concat(), &eof()]);
     let stream = cat(&[&globals(globals(0).len() as u32), &sheet]);
-    read_xls(&compound("Workbook", &stream)).unwrap()
+    compound("Workbook", &stream)
 }
 
 /// DVal: flags, the input window's position, no drop-down object (-1), then `count` rules.
@@ -108,6 +112,53 @@ fn hex(s: &str) -> Vec<u8> {
 const SKIPPED: &str = "some data validation rules could not be read and were skipped";
 const IGNORED: &str =
     "some data validation records were ignored, as Excel ignores them: no DVal record before them, or past the number of rules it gives";
+
+#[test]
+fn literal_list_items_preserve_comma_boundaries_without_changing_legacy_rules() {
+    let literal = |text: &str| {
+        let units: Vec<u16> = text.encode_utf16().collect();
+        cat(&[&[0x17, units.len() as u8, 1], &u16s(&units)])
+    };
+    let list = |token: &[u8], col| dv(flags(3, 2, 0, DEFAULTS | STR_LOOKUP), no_msgs(), token, &[], &[[0, 0, col, col]]);
+    let records = [
+        dval(8),
+        rule(3, 0, 0, &[], &[], &[]), // No ranges, so no returned rule index.
+        // Three BIFF strings with the same legacy formula but different item boundaries.
+        dv(
+            flags(3, 2, 0, DEFAULTS | STR_LOOKUP | SUPPRESS_COMBO),
+            [msg("Pick"), msg("Invalid choice"), msg("Pick a value"), msg("Choose an item")],
+            &hex("170e005245442c475245454e2c424c5545"),
+            &[],
+            &[[0, 0, 0, 0]],
+        ),
+        list(&hex("170e005245442c475245454e00424c5545"), 1),
+        list(&hex("170e0052454400475245454e00424c5545"), 2),
+        rule(3, 0, 0, &hex("250000010006000600"), &[], &[[0, 0, 3, 3]]),
+        list(&hex("1e0100"), 4), // Literal flag set, but a valid non-string token takes the existing fallback.
+        list(&hex("17ff01"), 5), // Truncated PtgStr is still skipped.
+        list(&literal("É,\"A\"\0\0É,\"A\""), 6),
+    ];
+    let bytes = workbook_bytes(&[], &records);
+    let legacy = craft_xls::read(&bytes).unwrap();
+    let (read, lists) = craft_xls::read_with_validation_lists(&bytes, craft_xls::Limits::default(), None).unwrap();
+    assert_eq!(read, legacy);
+    assert_eq!(lists.iter().map(|list| (list.sheet_index, list.validation_index)).collect::<Vec<_>>(), [(0, 0), (0, 1), (0, 2), (0, 5)]);
+    assert_eq!(lists[0].items().collect::<Vec<_>>(), ["RED,GREEN,BLUE"]);
+    assert_eq!(lists[1].items().collect::<Vec<_>>(), ["RED,GREEN", "BLUE"]);
+    assert_eq!(lists[2].items().collect::<Vec<_>>(), ["RED", "GREEN", "BLUE"]);
+    assert_eq!(lists[3].items().collect::<Vec<_>>(), ["É,\"A\"", "", "É,\"A\""]);
+    let rules = &read.workbook.sheets[0].validations;
+    assert!(rules[..3].iter().all(|rule| rule.formula1 == "\"RED,GREEN,BLUE\""));
+    let mut first = expected(&["A1"], ValidationType::List, Operator::Between, "\"RED,GREEN,BLUE\"", None);
+    first.in_cell_dropdown = false;
+    first.error_style = ErrorStyle::Information;
+    (first.prompt_title, first.error_title, first.prompt, first.error) =
+        ("Pick".into(), "Invalid choice".into(), "Pick a value".into(), "Choose an item".into());
+    assert_eq!(rules[0], first);
+    assert_eq!(rules[3].formula1, "$G$1:$G$2");
+    assert_eq!(rules[4].formula1, "1");
+    assert_eq!(rules[5].formula1, "\"É,\"\"A\"\",,É,\"\"A\"\"\"");
+}
 
 #[test]
 fn reads_every_kind_of_rule() {

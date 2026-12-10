@@ -13,7 +13,7 @@ use crate::model::{
     Visibility, Workbook,
 };
 use crate::records::{Cursor, Record, Records};
-use crate::{Error, Limits, Read, Warning, cond, drawing, notes, styles};
+use crate::{Error, Limits, LiteralValidationList, Read, Warning, cond, drawing, notes, styles};
 
 const MAX_STRINGS: usize = 4_000_000;
 pub(crate) const MAX_SHEETS: usize = 4096;
@@ -187,13 +187,23 @@ pub fn read(bytes: &[u8]) -> Result<Read, Error> {
 
 /// [`read`] with the caller's [`Limits`].
 pub fn read_with(bytes: &[u8], limits: Limits) -> Result<Read, Error> {
-    read_stream(workbook_stream(bytes)?, limits, None)
+    read_stream(workbook_stream(bytes)?, limits, None, None)
 }
 
 /// [`read_with`] for a workbook encrypted with a password (RC4 or RC4 CryptoAPI). A workbook
 /// without one reads as with [`read_with`], whatever the password.
 pub fn read_with_password(bytes: &[u8], limits: Limits, password: &str) -> Result<Read, Error> {
-    read_stream(workbook_stream(bytes)?, limits, Some(password))
+    read_stream(workbook_stream(bytes)?, limits, Some(password), None)
+}
+
+/// Reads a workbook and the original items for each decoded literal data validation list.
+/// Optional `password` follows [`read_with_password`]. The workbook retains the legacy
+/// comma-separated `formula1`, and formula-backed rules have no literal item entry.
+/// Retained list text counts toward `Limits::max_text`.
+pub fn read_with_validation_lists(bytes: &[u8], limits: Limits, password: Option<&str>) -> Result<(Read, Vec<LiteralValidationList>), Error> {
+    let mut lists = Vec::new();
+    let read = read_stream(workbook_stream(bytes)?, limits, password, Some(&mut lists))?;
+    Ok((read, lists))
 }
 
 /// Whether the bytes are a workbook encrypted with a password (its globals hold a FilePass
@@ -215,7 +225,12 @@ fn decrypt(stream: &mut [u8], password: Option<&str>) -> Result<(), Error> {
     }
 }
 
-fn read_stream(mut stream: Vec<u8>, limits: Limits, password: Option<&str>) -> Result<Read, Error> {
+fn read_stream(
+    mut stream: Vec<u8>,
+    limits: Limits,
+    password: Option<&str>,
+    mut lists: Option<&mut Vec<LiteralValidationList>>,
+) -> Result<Read, Error> {
     if crate::crypt::filepass(&stream).is_some() {
         decrypt(&mut stream, password)?;
     }
@@ -243,12 +258,18 @@ fn read_stream(mut stream: Vec<u8>, limits: Limits, password: Option<&str>) -> R
             model_index.push(None);
             continue;
         }
-        let Some(st) = worksheet(&stream, bs, &g, &plain, &mut budget, &mut report)? else {
+        let Some(mut st) = worksheet(&stream, bs, &g, &plain, &mut budget, &mut report, lists.is_some())? else {
             report.warn(Warning::DialogSheet);
             model_index.push(None);
             continue;
         };
-        model_index.push(Some(parsed.len()));
+        let sheet_index = parsed.len();
+        model_index.push(Some(sheet_index));
+        if let Some(lists) = lists.as_mut()
+            && let Some(entries) = st.literal_validation_lists.take()
+        {
+            lists.extend(entries.into_iter().map(|(validation_index, items)| LiteralValidationList { sheet_index, validation_index, items }));
+        }
         parsed.push((bs.visibility, st));
     }
     // Every sheet's mandatory text is charged by now; shared formulas take what is left.
@@ -491,6 +512,7 @@ struct SheetState<'g> {
     /// Dv records still to read: the last DVal's count, less those read since. Excel reads
     /// exactly that many after a DVal, and none without one.
     dv_left: u32,
+    literal_validation_lists: Option<Vec<(usize, String)>>,
     /// The comment object the last Obj record described, waiting for its TxO.
     note_object: Option<u16>,
     /// Comment texts by object id.
@@ -636,6 +658,7 @@ fn worksheet<'g>(
     plain: &'g [bool],
     budget: &mut Budget,
     report: &mut Report,
+    collect_validation_lists: bool,
 ) -> Result<Option<SheetState<'g>>, Error> {
     if bs.pos >= stream.len() {
         return Err(invalid(format!("sheet '{}' points outside the Workbook stream", bs.name)));
@@ -658,6 +681,7 @@ fn worksheet<'g>(
         dropped: 0,
         unsupported: vec![],
         dv_left: 0,
+        literal_validation_lists: collect_validation_lists.then(Vec::new),
         note_object: None,
         note_texts: HashMap::new(),
         notes: vec![],
@@ -922,7 +946,13 @@ fn sheet_record(rec: &Record<'_>, st: &mut SheetState<'_>, budget: &mut Budget, 
                 Err(_) => None,
             };
             match rule {
-                Some(v) if st.sheet.validations.len() < crate::dv::MAX_RULES => st.sheet.validations.push(v),
+                Some((v, literal)) if st.sheet.validations.len() < crate::dv::MAX_RULES => {
+                    if let (Some(lists), Some(items)) = (&mut st.literal_validation_lists, literal) {
+                        budget.text(items.len())?;
+                        lists.push((st.sheet.validations.len(), items));
+                    }
+                    st.sheet.validations.push(v);
+                }
                 _ => report.warn(Warning::DataValidationSkipped),
             }
         }

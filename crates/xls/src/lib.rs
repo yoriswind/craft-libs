@@ -56,7 +56,7 @@ pub use model::{
     ConditionalFormat, DataValidation, DefinedName, DifferentialFormat, DxfFill, ErrorStyle, Fill, Font, Formula, HAlign, Note, Operator, Pattern,
     Picture, Range, Row, Script, Sheet, Underline, VAlign, ValidationType, Value, View, Visibility, Workbook,
 };
-pub use read::{is_encrypted, is_xls, read, read_with, read_with_password};
+pub use read::{is_encrypted, is_xls, read, read_with, read_with_password, read_with_validation_lists};
 
 /// Why a workbook could not be read.
 #[derive(Debug, Clone, PartialEq, Eq, thiserror::Error)]
@@ -152,6 +152,23 @@ pub enum Warning {
 pub struct Read {
     pub workbook: Workbook,
     pub warnings: Vec<Warning>,
+}
+
+/// Original items for one literal data validation list returned by [`read_with_validation_lists`].
+#[derive(Debug, Clone, PartialEq, Eq)]
+pub struct LiteralValidationList {
+    /// Zero-based index in [`Workbook::sheets`].
+    pub sheet_index: usize,
+    /// Zero-based index in the returned sheet's [`Sheet::validations`].
+    pub validation_index: usize,
+    items: String,
+}
+
+impl LiteralValidationList {
+    /// The decoded items in file order, including any commas, quotes and empty items.
+    pub fn items(&self) -> impl Iterator<Item = &str> + '_ {
+        self.items.split('\0')
+    }
 }
 
 /// Caps on what one workbook may hold. The defaults suit a spreadsheet application; a caller
