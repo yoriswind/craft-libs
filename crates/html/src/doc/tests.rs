@@ -763,6 +763,203 @@ fn cells_give_their_columns_widths() {
 }
 
 #[test]
+fn page_import_preserves_explicit_cell_padding_and_widths() {
+    use craft_wordmodel::Block;
+
+    // Original HTML covering physical padding and the existing declaration cascade.
+    let doc = import_page(
+        "<style>td.two { padding:1PT 4px; padding-left:5pt!important }</style>
+         <table><tr>
+         <td style='width:110pt; padding:16pt'>Inset</td>
+         <td style='width:110pt; padding:0'>Flush</td>
+         <td style='width:110pt'>Default</td>
+         <th style='width:110pt; padding:1pt 2pt 3pt 4pt; padding-left:0; padding-right:8px; padding:1pt -2pt'>Edges</th>
+         </tr><tr>
+         <td class='two' style='padding-left:1pt'>Two values</td>
+         <td style='padding:1pt 2pt 3pt'>Three values</td>
+         <td style='padding-right:8px'>One edge</td>
+         <td style='padding:medium; padding:10%; padding:1em; padding-top:1 pt; padding-left:3; padding-right:-1pt;
+                    padding:1px 2px 3px 4px 5px'>Invalid</td>
+         </tr></table>",
+        &|_| None,
+    );
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    assert_eq!(table.grid, [110.0; 4]);
+    let widths = table.rows.iter().flat_map(|row| &row.cells).map(|cell| cell.props.width).collect::<Vec<_>>();
+    assert_eq!(widths, [Some(110.0); 8]);
+    let margins = table.rows.iter().flat_map(|row| &row.cells).map(|cell| cell.props.margins).collect::<Vec<_>>();
+    assert_eq!(
+        margins,
+        [
+            Some([16.0; 4]),
+            Some([0.0; 4]),
+            None,
+            Some([1.0, 0.0, 3.0, 6.0]),
+            Some([1.0, 5.0, 1.0, 3.0]),
+            Some([1.0, 2.0, 3.0, 2.0]),
+            Some([0.0, 0.0, 0.0, 6.0]),
+            None,
+        ],
+    );
+}
+
+#[test]
+fn table_cell_padding_respects_comment_and_length_token_boundaries() {
+    use craft_wordmodel::Block;
+
+    let doc = import_page(
+        "<style>
+          td/**/.from-sheet {padding:16pt/**/8pt; padding-left:4px!/**/important; padding-right:1/**/pt}
+          t/**/d.from-sheet {padding-right:99pt!important}
+         </style>
+         <table><tr>
+         <td style='padding:16pt /* inset; still in the comment */'>Trailing</td>
+         <td class='from-sheet' style='padding-left:1pt'>Sheet</td>
+         <td style='padding:16pt; padding:1&nbsp;pt; padding-right:1/**/pt; padding-left:&nbsp;0'>Invalid boundaries</td>
+         <td style='padding:1pt/**/2pt 3pt/**/4pt; padding-left:0'>Shorthand</td>
+         <td style='padding:+.5in 1e1px 2.54cm 25.4mm; padding-top:1.pt'>Numbers</td>
+         </tr></table>",
+        &|_| None,
+    );
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+    assert_eq!(margins, [Some([16.0; 4]), Some([16.0, 3.0, 16.0, 8.0]), Some([16.0; 4]), Some([1.0, 0.0, 3.0, 2.0]), Some([36.0, 72.0, 72.0, 7.5])],);
+}
+
+#[test]
+fn quoted_css_semicolons_do_not_override_cell_padding() {
+    use craft_wordmodel::Block;
+
+    let doc = import_page(
+        r#"<style>
+             td.sheet {padding:16pt; font-family:"/*;padding:0;*/"}
+             td.important {padding-left:7pt!important}
+           </style>
+           <table><tr>
+             <td class="sheet">Stylesheet</td>
+             <td style='padding:16pt; font-family:"/*;padding:0;*/"'>Inline</td>
+             <td class="important" style='padding:16pt; font-family:"a\";padding-left:0!important;z"; padding-right:5pt'>Escaped</td>
+             <td style='padding:16pt; background:url(art;variant.png); padding-bottom:8pt'>Function</td>
+           </tr></table>"#,
+        &|_| None,
+    );
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+    assert_eq!(margins, [Some([16.0; 4]), Some([16.0; 4]), Some([16.0, 7.0, 16.0, 5.0]), Some([16.0, 16.0, 8.0, 16.0])]);
+}
+
+#[test]
+fn stylesheet_braces_inside_css_strings_and_urls_do_not_end_the_rule() {
+    use craft_wordmodel::Block;
+
+    let doc = import_page(
+        r#"<style>
+             td.quoted-left {font-family:"a{b"; color:red; padding:16pt}
+             td.quoted-right {font-family:"a}b"; color:blue; padding:14pt}
+             td.url-left {background-image:url(icon{set}.png); color:purple; padding:12pt}
+             td.url-right {background-image:url(icon}set.png); color:orange; padding:10pt}
+             @media screen { td.nested {padding:99pt} }
+             td.plain {color:green; padding:4pt}
+           </style>
+           <table><tr>
+             <td class="quoted-left">Quoted left</td>
+             <td class="quoted-right">Quoted right</td>
+             <td class="url-left">URL left</td>
+             <td class="url-right">URL right</td>
+             <td class="nested">Nested</td>
+             <td class="plain">Plain</td>
+           </tr></table>"#,
+        &|_| None,
+    );
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+    assert_eq!(margins, [Some([16.0; 4]), Some([14.0; 4]), Some([12.0; 4]), Some([10.0; 4]), None, Some([4.0; 4])]);
+}
+
+#[test]
+fn independent_css_sources_keep_their_declaration_boundaries() {
+    use craft_wordmodel::Block;
+
+    let html = r#"<style>td { padding-left:7pt !important }</style>
+        <style>td.edge { font-family:"unfinished</style>
+        <table><tr><td class="edge" style="padding:16pt">Cell</td></tr></table>"#;
+    let doc = import_page(html, &|_| None);
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    assert_eq!(table.rows[0].cells[0].props.margins, Some([16.0, 7.0, 16.0, 16.0]));
+}
+
+#[test]
+fn bad_css_strings_stop_at_newlines_but_escaped_continuations_keep_their_semicolons() {
+    use craft_wordmodel::Block;
+
+    for newline in ["\n", "\r", "\r\n", "\x0c"] {
+        let html = format!(
+            "<table><tr><td style='font-family:\"unfinished{newline};padding:16pt'>Bad string</td>\
+             <td style='padding:16pt;font-family:\"a\\{newline};padding-left:0!important;z\";padding-right:5pt'>Continuation</td></tr></table>"
+        );
+        let doc = import_page(&html, &|_| None);
+        let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+        let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+        assert_eq!(margins, [Some([16.0; 4]), Some([16.0, 16.0, 16.0, 5.0])], "{newline:?}");
+    }
+}
+
+#[test]
+fn only_real_css_separators_count_toward_declaration_limits() {
+    use craft_wordmodel::Block;
+
+    let quoted = ";".repeat(512);
+    let full_inline = "color:red;".repeat(64);
+    let html = format!(
+        r#"<style>td.sheet {{font-family:"{quoted}"; padding:16pt}}</style>
+           <table><tr>
+             <td class="sheet">Stylesheet</td>
+             <td style='font-family:"{quoted}"; padding:16pt'>Inline</td>
+             <td style='{full_inline}padding:16pt'>Beyond the inline limit</td>
+           </tr></table>"#
+    );
+    let doc = import_page(&html, &|_| None);
+    let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+    let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+    assert_eq!(margins, [Some([16.0; 4]), Some([16.0; 4]), None]);
+}
+
+#[test]
+fn css_comment_normalization_preserves_strings_urls_and_compound_selectors() {
+    let sheet = r#"td/**/.inset{font-family:"a/*b*/"; background:url(image/*name*/.png); padding:2pt/* ; } */ 4pt}"#;
+    let expected = r#"td.inset{font-family:"a/*b*/"; background:url(image/*name*/.png); padding:2pt  4pt}"#;
+    assert_eq!(super::css::without_css_comments(sheet, true), expected);
+
+    let inline = r#"background:URL("image/*name*/.png");font-family:'a\'/*b*/';padding:2pt/**/4pt"#;
+    let expected = r#"background:URL("image/*name*/.png");font-family:'a\'/*b*/';padding:2pt 4pt"#;
+    assert_eq!(super::css::without_css_comments(inline, false), expected);
+}
+
+#[test]
+fn cell_padding_keeps_the_same_cascade_on_page_and_clipboard_import() {
+    use craft_wordmodel::Block;
+
+    // Original synthetic table: only the cell's own declarations set its insets.
+    let html = r#"<style>
+  td.inset { padding-left: 5pt !important; }
+</style>
+<table>
+  <tbody>
+    <tr>
+      <td class="inset" style='padding: 12pt 8pt; font-family: "sample; padding: 0 !important; suffix"; padding-right: 0'>Inset</td>
+      <td style="padding: 0">Explicit zero</td>
+      <td><span style="padding: 99pt">Default cell</span></td>
+    </tr>
+  </tbody>
+</table>"#;
+    for doc in [import_page(html, &|_| None), craft_flow::to_doc(&parse(html))] {
+        let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+        let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+        assert_eq!(margins, [Some([12.0, 5.0, 12.0, 0.0]), Some([0.0; 4]), None]);
+    }
+}
+
+#[test]
 fn col_elements_give_table_column_widths() {
     let f = parse("<table><colgroup><col width=100><col style='width: 150pt'></colgroup><tr><td>A</td><td>B</td></tr></table>");
     let FBlock::Table(t) = &f.blocks[0] else { panic!() };

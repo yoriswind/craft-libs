@@ -384,42 +384,23 @@ impl Sheet {
 /// Read the rules of a style sheet into `out`. At-rules (`@media`, `@page`…) and rules whose
 /// selectors aren't simple (descendants, pseudo-classes, attributes…) are skipped.
 pub(super) fn parse_sheet(css: &str, out: &mut Sheet) {
-    // Comments go, as do the `<!-- -->` old pages hide their styles in.
-    let mut text = String::with_capacity(css.len());
-    let mut rest = css;
-    while let Some(i) = rest.find("/*") {
-        text.push_str(rest.get(..i).unwrap_or(""));
-        rest = rest.get(i + 2..).and_then(|r| r.find("*/").and_then(|j| r.get(j + 2..))).unwrap_or("");
-    }
-    text.push_str(rest);
-    let text = text.replace("<!--", " ").replace("-->", " ");
+    use super::css::{next_css_block, split_css_declarations, without_css_comments};
+
+    // Keep comment boundaries within declarations and the old HTML style wrappers out.
+    let text = without_css_comments(css, true).replace("<!--", " ").replace("-->", " ");
     let mut rest = text.as_str();
-    while let Some(open) = rest.find('{') {
+    while let Some((open, block_end, has_nested_block)) = next_css_block(rest) {
         // A statement at-rule before it (`@charset "x";`, `@import url(a);`) isn't a selector.
         let selectors = rest.get(..open).unwrap_or("").rsplit(';').next().unwrap_or("").trim();
         let body = rest.get(open + 1..).unwrap_or("");
         // The block's end, counting nested braces (an at-rule's own rules).
-        let mut depth = 1usize;
-        let mut end = body.len();
-        for (i, c) in body.char_indices() {
-            match c {
-                '{' => depth += 1,
-                '}' => {
-                    depth -= 1;
-                    if depth == 0 {
-                        end = i;
-                        break;
-                    }
-                }
-                _ => {}
-            }
-        }
+        let end = block_end.map_or(body.len(), |end| end - open - 1);
         let decls = body.get(..end).unwrap_or("");
-        rest = body.get(end + 1..).unwrap_or("");
-        if selectors.starts_with('@') || decls.contains('{') || decls.len() > MAX_RULE_CSS {
+        rest = if block_end.is_some() { body.get(end + 1..).unwrap_or("") } else { "" };
+        if selectors.starts_with('@') || has_nested_block || decls.len() > MAX_RULE_CSS {
             continue;
         }
-        let (count, decls) = (decls.split(';').count(), Arc::<str>::from(decls));
+        let (count, decls) = (split_css_declarations(decls).count(), Arc::<str>::from(decls));
         for sel in selectors.split(',') {
             if out.rules.len() >= MAX_RULES {
                 return;
@@ -459,13 +440,26 @@ fn simple_selector(sel: &str) -> Option<(Option<String>, Vec<String>)> {
 impl Builder<'_> {
     /// An element's CSS: the declarations of the style sheet rules it matches, in cascade order,
     /// then its `style` attribute (later declarations win).
-    fn css_of(&mut self, name: &str, attrs: &[(String, String)]) -> String {
+    fn css_of(&mut self, name: &str, attrs: &[(String, String)]) -> (String, Option<[f32; 4]>) {
+        use super::css::{CellPadding, without_css_comments};
+
+        // Read padding on td/th before the generic cascade joins sources and
+        // reorders important declarations. A broken rule cannot swallow inline CSS.
+        let mut padding = matches!(name, "td" | "th").then(CellPadding::default);
+        let finish = |css: &str, padding: Option<CellPadding>| {
+            let margins = padding.and_then(|mut cell| {
+                let style = without_css_comments(attr(attrs, "style").unwrap_or(""), false);
+                cell.apply(&style, INLINE_DECLS);
+                cell.margins
+            });
+            (important_last(css), margins)
+        };
         // The `style` attribute's first declarations always fit in what is read of the result.
         let inline: Vec<&str> = attr(attrs, "style").unwrap_or("").split(';').take(INLINE_DECLS).collect();
         let inline = inline.join(";");
         let sheet = &self.sheet;
         if sheet.rules.is_empty() || self.css_work == 0 {
-            return important_last(&inline);
+            return finish(&inline, padding);
         }
         let mut classes: Vec<&str> = attr(attrs, "class").map(|c| c.split_whitespace().take(MAX_CLASSES).collect()).unwrap_or_default();
         classes.sort_unstable();
@@ -489,6 +483,9 @@ impl Builder<'_> {
             if css.len() + r.decls.len() > MAX_RULE_CSS || count + r.count > MAX_DECLS - INLINE_DECLS {
                 break;
             }
+            if let Some(cell) = &mut padding {
+                cell.apply(&r.decls, r.count);
+            }
             css.push_str(&r.decls);
             css.push(';');
             count += r.count;
@@ -496,7 +493,7 @@ impl Builder<'_> {
         // A page whose rules cost too much to apply reads on without them.
         self.css_work = self.css_work.saturating_sub(candidates.len() + css.len());
         css.push_str(&inline);
-        important_last(&css)
+        finish(&css, padding)
     }
 }
 
@@ -1123,7 +1120,7 @@ impl<'r> Builder<'r> {
                 self.start_para().push_text("\u{200B}", &fmt);
             }
             "col" => {
-                let css = self.css_of(name, attrs);
+                let (css, _) = self.css_of(name, attrs);
                 let span = attr(attrs, "span").and_then(|v| v.trim().parse::<usize>().ok()).unwrap_or(1).clamp(1, MAX_TABLE_COLS);
                 let w = cell_width(&css, attrs);
                 if let Some(t) = self.tables.last_mut() {
@@ -1142,7 +1139,7 @@ impl<'r> Builder<'r> {
                 }
             }
             "colgroup" => {
-                let css = self.css_of(name, attrs);
+                let (css, _) = self.css_of(name, attrs);
                 let span = attr(attrs, "span").and_then(|v| v.trim().parse::<usize>().ok()).unwrap_or(1).clamp(1, MAX_TABLE_COLS);
                 let w = cell_width(&css, attrs);
                 if let Some(t) = self.tables.last_mut() {
@@ -1325,7 +1322,7 @@ impl<'r> Builder<'r> {
         if kind != ElKind::Inline {
             self.flush();
         }
-        let css = self.css_of(name, attrs);
+        let (css, margins) = self.css_of(name, attrs);
         let ElementStyle { mut fmt, block_background, align, preserve, page_break, page_break_after } = self.element_style(name, attrs, kind, &css);
         match kind {
             ElKind::Table => self.tables.push(TableB {
@@ -1403,7 +1400,7 @@ impl<'r> Builder<'r> {
                     shading,
                     borders: cell_borders(&css),
                     valign,
-                    margins: None,
+                    margins,
                     direction: Default::default(),
                     picture: None,
                     width: if colspan == 1 { cell_width(&css, attrs) } else { None },

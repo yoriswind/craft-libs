@@ -1,3 +1,5 @@
+use std::borrow::Cow;
+
 use super::builder::decls;
 use super::import::PAGE_FONT;
 use super::{Align, Fmt, Rgb, model, parse_color};
@@ -41,6 +43,237 @@ fn css_len_pt_with_base(v: &str, em_pt: f32) -> Option<f32> {
             _ => num(&v).map(|p| p * 0.75),
         }
     }
+}
+
+/// Accumulate physical cell insets across matched rules and the inline style.
+/// Higher-priority edges survive later normal shorthands. An explicit zero is
+/// different from leaving the document's default margins in effect.
+#[derive(Default)]
+pub(super) struct CellPadding {
+    pub(super) margins: Option<[f32; 4]>,
+    important: [bool; 4],
+}
+
+impl CellPadding {
+    pub(super) fn apply(&mut self, source: &str, limit: usize) {
+        for declaration in split_css_declarations(source).take(limit) {
+            let Some((key, raw)) = declaration.split_once(':') else { continue };
+            let raw = trim_css_whitespace(raw);
+            let priority = raw.rsplit_once('!').filter(|(_, tail)| trim_css_whitespace(tail).eq_ignore_ascii_case("important"));
+            let value = priority.map_or(raw, |(v, _)| trim_css_whitespace(v));
+            let important = priority.is_some();
+            let name = trim_css_whitespace(key).to_ascii_lowercase();
+            if name == "padding" {
+                if let Some(edges) = padding_edges(value) {
+                    for (i, length) in edges.into_iter().enumerate() {
+                        self.set(i, length, important);
+                    }
+                }
+            } else if let Some(edge) = ["padding-top", "padding-left", "padding-bottom", "padding-right"].iter().position(|&k| k == name)
+                && let Some(length) = padding_len_pt(value)
+            {
+                self.set(edge, length, important);
+            }
+        }
+    }
+
+    fn set(&mut self, edge: usize, length: f32, important: bool) {
+        if important || !self.important[edge] {
+            self.margins.get_or_insert([0.0; 4])[edge] = length;
+            self.important[edge] = important;
+        }
+    }
+}
+
+/// CSS shorthand order is clockwise. Flow stores top, left, bottom, right.
+fn padding_edges(value: &str) -> Option<[f32; 4]> {
+    let lengths = value.split(is_css_whitespace).filter(|s| !s.is_empty()).take(5).map(padding_len_pt).collect::<Option<Vec<_>>>()?;
+    match *lengths.as_slice() {
+        [all] => Some([all; 4]),
+        [vertical, horizontal] => Some([vertical, horizontal, vertical, horizontal]),
+        [top, horizontal, bottom] => Some([top, horizontal, bottom, horizontal]),
+        [top, right, bottom, left] => Some([top, left, bottom, right]),
+        _ => None,
+    }
+}
+
+fn padding_len_pt(value: &str) -> Option<f32> {
+    let value = value.to_ascii_lowercase();
+    if let Some(coefficient) = ["pt", "px", "in", "cm", "mm"].into_iter().find_map(|unit| value.strip_suffix(unit)) {
+        let number = css_number(coefficient)?;
+        if number >= 0.0 {
+            return css_len_pt(&value).filter(|v| v.is_finite());
+        }
+        return None;
+    }
+    css_number(&value).filter(|n| *n == 0.0).map(|_| 0.0)
+}
+
+/// A complete CSS number, with no whitespace before a unit or inside the coefficient.
+fn css_number(s: &str) -> Option<f64> {
+    let digit = |c: char| c.is_ascii_digit();
+    let whole = s.strip_prefix(['+', '-']).unwrap_or(s);
+    let rest = whole.trim_start_matches(digit);
+    let rest = if let Some(fraction) = rest.strip_prefix('.') {
+        let end = fraction.trim_start_matches(digit);
+        if end.len() == fraction.len() {
+            return None;
+        }
+        end
+    } else if rest.len() < whole.len() {
+        rest
+    } else {
+        return None;
+    };
+    if let Some(exponent) = rest.strip_prefix(['e', 'E']) {
+        let digits = exponent.strip_prefix(['+', '-']).unwrap_or(exponent);
+        if digits.is_empty() || !digits.bytes().all(|b| b.is_ascii_digit()) {
+            return None;
+        }
+    } else if !rest.is_empty() {
+        return None;
+    }
+    s.parse::<f64>().ok().filter(|n| n.is_finite())
+}
+
+/// Remove real CSS comments before splitting declarations. A comment in a declaration
+/// separates neighboring tokens, but a comment between a selector's tag and class does
+/// not turn that compound selector into a descendant selector.
+pub(super) fn without_css_comments(css: &str, stylesheet: bool) -> Cow<'_, str> {
+    if !css.contains("/*") {
+        return Cow::Borrowed(css);
+    }
+    let bytes = css.as_bytes();
+    let mut out = String::with_capacity(css.len());
+    let (mut i, mut copied) = (0, 0);
+    let (mut braces, mut parens) = (0usize, 0usize);
+    while let Some(&c) = bytes.get(i) {
+        let after = &bytes[i + 1..];
+        match c {
+            b'\\' => i += if after.is_empty() { 1 } else { 2 },
+            b'\'' | b'"' => i += 1 + css_string_end(after, c),
+            b'(' if starts_raw_css_url(&bytes[..i], after) => i += 1 + css_delimited_end(after, b')'),
+            b'/' if after.starts_with(b"*") => {
+                out.push_str(&css[copied..i]);
+                let body = &css[i + 2..];
+                i = body.find("*/").map_or(css.len(), |end| i + end + 4);
+                if !stylesheet || braces > 0 || selector_words_would_join(out.as_bytes().last().copied(), bytes.get(i).copied()) {
+                    out.push(' ');
+                }
+                copied = i;
+            }
+            _ => {
+                match c {
+                    b'(' => parens += 1,
+                    b')' => parens = parens.saturating_sub(1),
+                    b'{' if parens == 0 => braces += 1,
+                    b'}' if parens == 0 => braces = braces.saturating_sub(1),
+                    _ => {}
+                }
+                i += 1;
+            }
+        }
+    }
+    out.push_str(&css[copied..]);
+    Cow::Owned(out)
+}
+
+/// The length through the closing delimiter, ignoring delimiters escaped with a backslash.
+fn css_delimited_end(bytes: &[u8], delimiter: u8) -> usize {
+    let mut escaped = false;
+    for (i, b) in bytes.iter().copied().enumerate() {
+        if escaped {
+            escaped = false;
+        } else if b == delimiter {
+            return i + 1;
+        } else {
+            escaped = b == b'\\';
+        }
+    }
+    bytes.len()
+}
+
+/// The length through a string's closing quote, or up to its unescaped newline.
+/// CSS normalizes CR, CRLF and form feed to LF, including after a backslash.
+fn css_string_end(bytes: &[u8], quote: u8) -> usize {
+    let mut i = 0;
+    while let Some(&b) = bytes.get(i) {
+        match b {
+            b if b == quote => return i + 1,
+            b'\n' | b'\r' | b'\x0c' => return i,
+            b'\\' if bytes[i + 1..].starts_with(b"\r\n") => i += 3,
+            b'\\' if i + 1 < bytes.len() => i += 2,
+            _ => i += 1,
+        }
+    }
+    i
+}
+
+/// Structural punctuation outside CSS strings, escapes and functions.
+/// A delimiter in a font name or URL must not create a new cell declaration.
+fn delimiters(css: &str) -> impl Iterator<Item = (usize, u8)> + '_ {
+    let bytes = css.as_bytes();
+    let (mut i, mut parens) = (0, 0usize);
+    std::iter::from_fn(move || {
+        while let Some(&byte) = bytes.get(i) {
+            let at = i;
+            i += 1;
+            match byte {
+                b'\\' if i < bytes.len() => i += 1,
+                b'\'' | b'"' => i += css_string_end(&bytes[i..], byte),
+                b'(' if starts_raw_css_url(&bytes[..at], &bytes[i..]) => i += css_delimited_end(&bytes[i..], b')'),
+                b'(' => parens += 1,
+                b')' => parens = parens.saturating_sub(1),
+                b';' | b'{' | b'}' if parens == 0 => return Some((at, byte)),
+                _ => {}
+            }
+        }
+        None
+    })
+}
+
+pub(super) fn next_css_block(css: &str) -> Option<(usize, Option<usize>, bool)> {
+    let mut marks = delimiters(css);
+    let (open, _) = marks.find(|&(_, c)| c == b'{')?;
+    let mut depth = 1usize;
+    let mut nested = false;
+    for (pos, c) in marks {
+        match c {
+            b'{' => {
+                depth += 1;
+                nested = true;
+            }
+            b'}' if depth == 1 => return Some((open, Some(pos), nested)),
+            b'}' => depth -= 1,
+            _ => {}
+        }
+    }
+    Some((open, None, nested))
+}
+
+pub(super) fn split_css_declarations(css: &str) -> impl Iterator<Item = &str> {
+    let mut start = 0;
+    let ends = delimiters(css).filter_map(|(pos, c)| (c == b';').then_some(pos));
+    ends.chain(std::iter::once(css.len())).map(move |end| {
+        let declaration = &css[start..end];
+        start = end + 1;
+        declaration
+    })
+}
+
+fn css_name_byte(b: u8) -> bool {
+    b.is_ascii_alphanumeric() || matches!(b, b'-' | b'_') || !b.is_ascii()
+}
+
+fn selector_words_would_join(before: Option<u8>, after: Option<u8>) -> bool {
+    before.is_some_and(css_name_byte) && after.is_some_and(css_name_byte)
+}
+
+fn starts_raw_css_url(before: &[u8], after: &[u8]) -> bool {
+    let Some(start) = before.len().checked_sub(3) else { return false };
+    before[start..].eq_ignore_ascii_case(b"url")
+        && before[..start].last().is_none_or(|&b| !css_name_byte(b) && b != b'\\')
+        && !matches!(after.iter().copied().find(|b| !b.is_ascii_whitespace()), Some(b'\'' | b'"'))
 }
 
 pub(super) fn strip_important(v: &str) -> &str {
