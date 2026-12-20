@@ -763,6 +763,30 @@ fn cells_give_their_columns_widths() {
 }
 
 #[test]
+fn cell_padding_keeps_the_same_cascade_on_page_and_clipboard_import() {
+    use craft_wordmodel::Block;
+
+    // Original synthetic table: only the cell's own declarations set its insets.
+    let html = r#"<style>
+  td.inset { padding-left: 5pt !important; }
+</style>
+<table>
+  <tbody>
+    <tr>
+      <td class="inset" style='padding: 12pt 8pt; font-family: "sample; padding: 0 !important; suffix"; padding-right: 0'>Inset</td>
+      <td style="padding: 0">Explicit zero</td>
+      <td><span style="padding: 99pt">Default cell</span></td>
+    </tr>
+  </tbody>
+</table>"#;
+    for doc in [import_page(html, &|_| None), craft_flow::to_doc(&parse(html))] {
+        let Block::Table(table) = &*doc.body[0] else { panic!("expected an imported table") };
+        let margins: Vec<_> = table.rows[0].cells.iter().map(|cell| cell.props.margins).collect();
+        assert_eq!(margins, [Some([12.0, 5.0, 12.0, 0.0]), Some([0.0; 4]), None]);
+    }
+}
+
+#[test]
 fn col_elements_give_table_column_widths() {
     let f = parse("<table><colgroup><col width=100><col style='width: 150pt'></colgroup><tr><td>A</td><td>B</td></tr></table>");
     let FBlock::Table(t) = &f.blocks[0] else { panic!() };
