@@ -123,7 +123,7 @@ fn styled_table_cells_keep_restarted_nested_lists() {
         let expected_align = if table_style.is_some() { Some(Align::Center) } else { None };
         let Block::Table(table) = Arc::make_mut(&mut doc.body[0]) else { panic!("expected a document table") };
         table.props.style = table_style;
-        let back = from_doc_with(&doc, FlowOpts { paras: true, ..Default::default() });
+        let back = from_doc_with(&doc, FlowOpts { lists: true, paras: true, ..Default::default() });
         let FBlock::Table(table) = &back.blocks[0] else { panic!("expected a flow table") };
         let entries = paras(&table.rows[0][0].blocks);
         let [root_item, restarted, continued, sibling] = entries.as_slice() else { panic!("expected four paragraphs") };
