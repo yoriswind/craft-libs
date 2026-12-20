@@ -1384,9 +1384,8 @@ fn with_cell_text(doc: &Document, blocks: &Blocks, styled: &StyledCell, margins:
                 if !table.is_empty() {
                     let mut props = doc.styles.table_para_patch(&p.props, &table);
                     props.overlay(&p.props);
-                    // These list identities belong to the paragraph, not to an inherited style.
+                    // Direct only, so no overlay carries it: a list item's further paragraph stays one.
                     props.list_item = p.props.list_item;
-                    props.list_parent = p.props.list_parent;
                     p.props = props;
                 }
                 if margins {
