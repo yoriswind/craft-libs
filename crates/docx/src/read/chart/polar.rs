@@ -1,4 +1,4 @@
-use super::canvas::{Rect, clip_text, fill, point_segments, stroke, text, text_w, widest};
+use super::canvas::{Rect, centered_text_width, clip_text, fill, point_segments, stroke, text, text_w, widest};
 use super::format::format_value;
 use super::model::{DataLabel, Kind, LabelPos, Series};
 use super::plot::{Axes, has_values};
@@ -175,7 +175,7 @@ fn general_value(v: f64) -> String {
 pub(super) fn draw_data_labels(out: &mut Vec<GraphicItem>, labels: &[DataLabel], fs: f32, beside_right: bool) {
     let lh = fs * LINE;
     for l in labels {
-        let w = text_w(&l.text, fs) + 4.0;
+        let w = centered_text_width(&l.text, fs);
         let (rect, align) = if l.inside {
             (Rect { x: l.x - w / 2.0, y: l.y - lh / 2.0, w, h: lh }, TextAlign::Center)
         } else if l.off > 0.0 || l.pos != LabelPos::Above {
