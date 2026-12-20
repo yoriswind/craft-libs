@@ -90,6 +90,55 @@ fn a_flow_survives_a_document() {
 }
 
 #[test]
+fn styled_table_cells_keep_restarted_nested_lists() {
+    use craft_flow::{FlowOpts, Spacing, from_doc_with};
+    use craft_wordmodel::{
+        Block,
+        props::ParaProps,
+        styles::{Style, StyleKind},
+    };
+    use std::sync::Arc;
+
+    let root = ListInfo { ordered: true, list: 10, ..Default::default() };
+    let child = ListInfo { ordered: true, level: 1, start: 7, list: 11, parent_list: Some(root.list), ..Default::default() };
+    let item = |label, list| FBlock::Para(Para { list: Some(list), ..para(Kind::Normal, vec![text(label, Fmt::default())]) });
+    let continuation = Para {
+        item: Some(child.level),
+        spacing: Spacing { left: Some(72.0), ..Default::default() },
+        ..para(Kind::Normal, vec![text("continued", Fmt::default())])
+    };
+    let cell =
+        Cell { blocks: vec![item("root", root), item("restart", child), FBlock::Para(continuation), item("next root", root)], ..Default::default() };
+    let mut doc = to_doc(&Flow { blocks: vec![FBlock::Table(FTable { rows: vec![vec![cell]], ..Default::default() })], ..Default::default() });
+    let style = Style {
+        id: "CenteredCell".into(),
+        kind: StyleKind::Table,
+        para: ParaProps { align: Some(Align::Center), ..Default::default() },
+        ..Default::default()
+    };
+    let style_id = style.id.clone();
+    Arc::make_mut(&mut doc.styles).styles.push(style);
+
+    for table_style in [None, Some(style_id)] {
+        let expected_align = if table_style.is_some() { Some(Align::Center) } else { None };
+        let Block::Table(table) = Arc::make_mut(&mut doc.body[0]) else { panic!("expected a document table") };
+        table.props.style = table_style;
+        let back = from_doc_with(&doc, FlowOpts { paras: true, ..Default::default() });
+        let FBlock::Table(table) = &back.blocks[0] else { panic!("expected a flow table") };
+        let entries = paras(&table.rows[0][0].blocks);
+        let [root_item, restarted, continued, sibling] = entries.as_slice() else { panic!("expected four paragraphs") };
+        let root = root_item.list.expect("ordered root");
+        let child = restarted.list.expect("restarted child");
+        let root_id = root.source_list.expect("source identity for the enclosing list");
+        assert_eq!(restarted.align, expected_align);
+        assert_eq!((child.level, child.start, child.parent_list), (1, 7, Some(root_id)));
+        assert_ne!(child.list, root.list);
+        assert_eq!((continued.list, continued.item), (None, Some(child.level)));
+        assert_eq!(sibling.list.map(|item| item.list), Some(root.list));
+    }
+}
+
+#[test]
 fn pictures_are_sniffed_and_sized_from_their_headers() {
     assert_eq!(craft_flow::sniff_image(PNG), Some("png"));
     assert_eq!(craft_flow::image_px(PNG), Some((1, 1)));
